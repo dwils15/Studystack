@@ -1,3 +1,4 @@
+
 name: Update StudyStack deck index
 
 on:
@@ -6,10 +7,15 @@ on:
     paths:
       - 'decks/*.json'
       - '!decks/index.json'
+      - '.github/workflows/**'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: studystack-deck-index
+  cancel-in-progress: false
 
 jobs:
   update-index:
@@ -30,37 +36,90 @@ jobs:
 
           folder = Path('decks')
           decks = []
+          skipped = []
+
+          excluded = {
+              'index.json',
+              'flashcards-additions.json'
+          }
+
           for path in sorted(folder.glob('*.json')):
-              if path.name == 'index.json':
+              if path.name in excluded:
                   continue
-              with path.open(encoding='utf-8') as f:
-                  data = json.load(f)
-              if not isinstance(data, dict):
-                  raise ValueError(f'{path}: expected a JSON object')
-              title = data.get('title') or data.get('name')
-              cards = data.get('cards') or data.get('flashcards') or data.get('questions')
-              if not isinstance(title, str) or not title.strip():
-                  raise ValueError(f'{path}: missing title')
-              if not isinstance(cards, list):
-                  raise ValueError(f'{path}: missing cards array')
-              decks.append({'title': title.strip(), 'file': path.name})
+
+              try:
+                  with path.open(encoding='utf-8-sig') as f:
+                      data = json.load(f)
+
+                  if not isinstance(data, dict):
+                      raise ValueError('Expected a JSON object')
+
+                  title = data.get('title') or data.get('name')
+
+                  cards = data.get('cards')
+                  if cards is None:
+                      cards = data.get('flashcards')
+                  if cards is None:
+                      cards = data.get('questions')
+
+                  if not isinstance(title, str) or not title.strip():
+                      raise ValueError('Missing title')
+
+                  if not isinstance(cards, list) or not cards:
+                      raise ValueError('Missing or empty cards array')
+
+                  entry = {
+                      'title': title.strip(),
+                      'file': path.name
+                  }
+
+                  subject = data.get('subject')
+                  if isinstance(subject, str) and subject.strip():
+                      entry['subject'] = subject.strip()
+
+                  decks.append(entry)
+                  print(f'Indexed: {path.name}')
+
+              except (ValueError, OSError) as e:
+                  skipped.append(path.name)
+                  print(f'::warning file={path}::{e}')
+
+          if not decks:
+              raise ValueError(
+                  'No valid decks found. Existing index preserved.'
+              )
 
           index = {'decks': decks}
+
           (folder / 'index.json').write_text(
-              json.dumps(index, indent=2, ensure_ascii=False) + '\n', encoding='utf-8'
+              json.dumps(
+                  index,
+                  indent=2,
+                  ensure_ascii=False
+              ) + '\n',
+              encoding='utf-8'
           )
+
           print(f'Indexed {len(decks)} study guides')
+          print(f'Skipped {len(skipped)} invalid files')
+
+          if skipped:
+              print('Files requiring review:')
+              for name in skipped:
+                  print(f' - {name}')
           PY
 
       - name: Commit updated index if changed
         shell: bash
         run: |
-          if git diff --quiet -- decks/index.json; then
+          git add decks/index.json
+
+          if git diff --cached --quiet -- decks/index.json; then
             echo 'Deck index already up to date.'
             exit 0
           fi
+
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add decks/index.json
           git commit -m 'Automatically update StudyStack deck index'
           git push
