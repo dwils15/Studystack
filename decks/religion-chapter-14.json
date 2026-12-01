@@ -4,12 +4,12 @@
   "cards": [
     {
       "front": "What does contrition mean?",
-      "back": "Sorrow for our sins",
+      "back": "Being sorry for your sins and wanting to live better.",
       "choices": [
-        "Thinking about wrongs we have done and good we failed to do",
-        "Sorrow for our sins",
+        "A prayerful way of thinking about how we have followed the Ten Commandments.",
+        "Being sorry for your sins and wanting to live better.",
         "A firm desire not to sin again",
-        "A prayer or action after confession"
+        "A prayer or an act to make up for sin."
       ],
       "explanation": "We are sorry for hurting others and offending God."
     },
@@ -17,59 +17,59 @@
       "front": "What does repentance mean?",
       "back": "A firm desire not to sin again",
       "choices": [
-        "The sacrament that forgives sins after Baptism",
+        "The Sacrament in which God’s forgiveness for sin is given through the Church.",
         "A firm desire not to sin again",
-        "Thinking about wrongs we have done and good we failed to do",
-        "A prayer or action after confession"
+        "A prayerful way of thinking about how we have followed the Ten Commandments.",
+        "A prayer or an act to make up for sin."
       ],
       "explanation": "We decide to turn away from sin."
     },
     {
       "front": "What does penance mean?",
-      "back": "A prayer or action after confession",
+      "back": "A prayer or an act to make up for sin.",
       "choices": [
-        "A prayer or action after confession",
-        "Thinking about wrongs we have done and good we failed to do",
-        "The sacrament that forgives sins after Baptism",
+        "A prayer or an act to make up for sin.",
+        "A prayerful way of thinking about how we have followed the Ten Commandments.",
+        "The Sacrament in which God’s forgiveness for sin is given through the Church.",
         "A firm desire not to sin again"
       ],
       "explanation": "It helps repair the harm caused by sin."
     },
     {
-      "front": "What does Reconciliation mean?",
-      "back": "The sacrament that forgives sins after Baptism",
+      "front": "What is the Sacrament of Penance and Reconciliation?",
+      "back": "The Sacrament in which God’s forgiveness for sin is given through the Church.",
       "choices": [
-        "Our inner judgment about right and wrong",
-        "Sorrow for our sins",
-        "The sacrament that forgives sins after Baptism",
+        "God’s gift that helps us make choices about right and wrong.",
+        "Being sorry for your sins and wanting to live better.",
+        "The Sacrament in which God’s forgiveness for sin is given through the Church.",
         "A firm desire not to sin again"
       ],
       "explanation": "Jesus heals our friendship with God and the Church."
     },
     {
       "front": "What does examination of conscience mean?",
-      "back": "Thinking about wrongs we have done and good we failed to do",
+      "back": "A prayerful way of thinking about how we have followed the Ten Commandments.",
       "choices": [
-        "Sorrow for our sins",
-        "A prayer or action after confession",
-        "Thinking about wrongs we have done and good we failed to do",
-        "Our inner judgment about right and wrong"
+        "Being sorry for your sins and wanting to live better.",
+        "A prayer or an act to make up for sin.",
+        "A prayerful way of thinking about how we have followed the Ten Commandments.",
+        "God’s gift that helps us make choices about right and wrong."
       ],
       "explanation": "We ask the Holy Spirit to help us recognize our sins."
     },
     {
       "front": "What does conscience mean?",
-      "back": "Our inner judgment about right and wrong",
+      "back": "God’s gift that helps us make choices about right and wrong.",
       "choices": [
-        "Our inner judgment about right and wrong",
-        "A prayer or action after confession",
+        "God’s gift that helps us make choices about right and wrong.",
+        "A prayer or an act to make up for sin.",
         "A firm desire not to sin again",
-        "The sacrament that forgives sins after Baptism"
+        "The Sacrament in which God’s forgiveness for sin is given through the Church."
       ],
       "explanation": "We form our conscience by learning God’s laws."
     },
     {
-      "front": "Which term means: Sorrow for our sins?",
+      "front": "Which term means: Being sorry for your sins and wanting to live better?",
       "back": "contrition",
       "choices": [
         "Reconciliation",
@@ -91,7 +91,7 @@
       "explanation": "We decide to turn away from sin."
     },
     {
-      "front": "Which term means: A prayer or action after confession?",
+      "front": "Which term means: A prayer or an act to make up for sin?",
       "back": "penance",
       "choices": [
         "penance",
@@ -102,18 +102,18 @@
       "explanation": "It helps repair the harm caused by sin."
     },
     {
-      "front": "Which term means: The sacrament that forgives sins after Baptism?",
-      "back": "Reconciliation",
+      "front": "Which term means: The Sacrament in which God’s forgiveness for sin is given through the Church?",
+      "back": "Sacrament of Penance and Reconciliation",
       "choices": [
         "penance",
         "conscience",
         "contrition",
-        "Reconciliation"
+        "Sacrament of Penance and Reconciliation"
       ],
       "explanation": "Jesus heals our friendship with God and the Church."
     },
     {
-      "front": "Which term means: Thinking about wrongs we have done and good we failed to do?",
+      "front": "Which term means: A prayerful way of thinking about how we have followed the Ten Commandments?",
       "back": "examination of conscience",
       "choices": [
         "examination of conscience",
@@ -124,7 +124,7 @@
       "explanation": "We ask the Holy Spirit to help us recognize our sins."
     },
     {
-      "front": "Which term means: Our inner judgment about right and wrong?",
+      "front": "Which term means: God’s gift that helps us make choices about right and wrong?",
       "back": "conscience",
       "choices": [
         "contrition",
@@ -408,6 +408,94 @@
         "Sorry"
       ],
       "explanation": "We ask God for mercy in Jesus’ name."
+    },
+    {
+      "front": "What does absolution mean?",
+      "back": "Words spoken by the priest during the Sacrament of Penance to grant forgiveness of sins in God’s name.",
+      "choices": [
+        "A prayer or an act to make up for sin.",
+        "A prayerful way of thinking about how we have followed the Ten Commandments.",
+        "Being sorry for your sins and wanting to live better.",
+        "Words spoken by the priest during the Sacrament of Penance to grant forgiveness of sins in God’s name."
+      ],
+      "explanation": "The priest speaks words of forgiveness in God’s name."
+    },
+    {
+      "front": "Which term means: Words spoken by the priest during the Sacrament of Penance to grant forgiveness of sins in God’s name?",
+      "back": "Absolution",
+      "choices": [
+        "Absolution",
+        "Penance",
+        "Examination of Conscience",
+        "Contrition"
+      ],
+      "explanation": "Absolution is the granting of forgiveness in God’s name."
+    },
+    {
+      "front": "Which story tells about a father welcoming home his son who had done wrong?",
+      "back": "The Prodigal Son",
+      "choices": [
+        "Zacchaeus",
+        "The Prodigal Son",
+        "Paul’s conversion",
+        "The Lost Sheep"
+      ],
+      "explanation": "The father welcomes his returning son with love, showing forgiveness."
+    },
+    {
+      "front": "Which story tells about a tax collector who promised to repay people he had cheated?",
+      "back": "Zacchaeus",
+      "choices": [
+        "Zacchaeus",
+        "The Lost Sheep",
+        "The Prodigal Son",
+        "Paul’s conversion"
+      ],
+      "explanation": "Zacchaeus changed his ways after meeting Jesus."
+    },
+    {
+      "front": "Which story tells about a shepherd searching for one missing sheep?",
+      "back": "The Lost Sheep",
+      "choices": [
+        "Zacchaeus",
+        "The Lost Sheep",
+        "The Prodigal Son",
+        "Paul’s conversion"
+      ],
+      "explanation": "The shepherd rejoices when the lost sheep is found."
+    },
+    {
+      "front": "What did the father do when the prodigal son returned?",
+      "back": "Welcomed him with love",
+      "choices": [
+        "Refused to forgive him",
+        "Sent him away",
+        "Welcomed him with love",
+        "Asked him never to return"
+      ],
+      "explanation": "The father shows us God’s mercy."
+    },
+    {
+      "front": "How did Zacchaeus show he wanted to change?",
+      "back": "He promised to repay people he had cheated",
+      "choices": [
+        "He promised to repay people he had cheated",
+        "He kept everything for himself",
+        "He hid from Jesus",
+        "He refused to help others"
+      ],
+      "explanation": "He wanted to make up for the wrong he had done."
+    },
+    {
+      "front": "What does the story of the Lost Sheep teach us?",
+      "back": "God cares for each of us and rejoices when we return to Him",
+      "choices": [
+        "God does not want sinners to return",
+        "God forgets people who wander away",
+        "God cares for each of us and rejoices when we return to Him",
+        "God cares only for people who never make mistakes"
+      ],
+      "explanation": "The shepherd’s care reminds us of God’s love."
     }
   ]
 }
