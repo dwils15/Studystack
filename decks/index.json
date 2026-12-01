@@ -6,7 +6,23 @@
     },
     {
       "title": "English Chapter 4 — Grammar and Vocabulary",
-      "file": "english-chapter-4.json"
+      "file": "english-chapter-4.json",
+      "subject": "English Reading"
+    },
+    {
+      "title": "Plural Nouns: -s, -es, -ies & Irregular",
+      "file": "english-plural-nouns.json",
+      "subject": "English Reading"
+    },
+    {
+      "title": "2nd Grade Spelling Bee 2026–2027 (One Bee)",
+      "file": "english-spelling-bee-grade-2-2026-2027.json",
+      "subject": "Spelling"
+    },
+    {
+      "title": "English Reading — Unit 2 Week 5 & 6 Vocabulary and Poetry Terms",
+      "file": "english-u2w5-w6-vocabulary.json",
+      "subject": "English Reading"
     },
     {
       "title": "Grammar — 100 Sentences: Parts of Speech & Sentence Types",
@@ -25,6 +41,16 @@
       "file": "math-chapter-6-subtraction-borrowing.json"
     },
     {
+      "title": "Physics Midterm — Quick Recall (Clear Answer Types)",
+      "file": "physics-midterm-concepts[1].json",
+      "subject": "Physics"
+    },
+    {
+      "title": "Physics Midterm — Exam Essentials (Clear Answer Types)",
+      "file": "physics-midterm-exam-essentials.json",
+      "subject": "Physics"
+    },
+    {
       "title": "Prepositions — Memorize the Complete List",
       "file": "prepositions-memorization.json"
     },
@@ -33,8 +59,28 @@
       "file": "religion-chapter-13.json"
     },
     {
+      "title": "Religion Chapter 14 — God’s Mercy and Forgiveness",
+      "file": "religion-chapter-14.json",
+      "subject": "Religion"
+    },
+    {
+      "title": "Religion — First Reconciliation at Home Practice",
+      "file": "religion-first-reconciliation.json",
+      "subject": "Religion"
+    },
+    {
       "title": "Social Studies Chapter 10 Study Guide",
       "file": "social-studies-chapter-10.json"
+    },
+    {
+      "title": "Three Branches of U.S. Government",
+      "file": "social-studies-three-branches-government.json",
+      "subject": "Social Studies"
+    },
+    {
+      "title": "Spelling — Unit 2 Week 5 (Three-Letter Blends)",
+      "file": "spelling-u2w5.json",
+      "subject": "Spelling"
     }
   ]
 }
