@@ -1,0 +1,413 @@
+{
+  "title": "Religion Chapter 14 — God’s Mercy and Forgiveness",
+  "subject": "Religion",
+  "cards": [
+    {
+      "front": "What does contrition mean?",
+      "back": "Sorrow for our sins",
+      "choices": [
+        "Thinking about wrongs we have done and good we failed to do",
+        "Sorrow for our sins",
+        "A firm desire not to sin again",
+        "A prayer or action after confession"
+      ],
+      "explanation": "We are sorry for hurting others and offending God."
+    },
+    {
+      "front": "What does repentance mean?",
+      "back": "A firm desire not to sin again",
+      "choices": [
+        "The sacrament that forgives sins after Baptism",
+        "A firm desire not to sin again",
+        "Thinking about wrongs we have done and good we failed to do",
+        "A prayer or action after confession"
+      ],
+      "explanation": "We decide to turn away from sin."
+    },
+    {
+      "front": "What does penance mean?",
+      "back": "A prayer or action after confession",
+      "choices": [
+        "A prayer or action after confession",
+        "Thinking about wrongs we have done and good we failed to do",
+        "The sacrament that forgives sins after Baptism",
+        "A firm desire not to sin again"
+      ],
+      "explanation": "It helps repair the harm caused by sin."
+    },
+    {
+      "front": "What does Reconciliation mean?",
+      "back": "The sacrament that forgives sins after Baptism",
+      "choices": [
+        "Our inner judgment about right and wrong",
+        "Sorrow for our sins",
+        "The sacrament that forgives sins after Baptism",
+        "A firm desire not to sin again"
+      ],
+      "explanation": "Jesus heals our friendship with God and the Church."
+    },
+    {
+      "front": "What does examination of conscience mean?",
+      "back": "Thinking about wrongs we have done and good we failed to do",
+      "choices": [
+        "Sorrow for our sins",
+        "A prayer or action after confession",
+        "Thinking about wrongs we have done and good we failed to do",
+        "Our inner judgment about right and wrong"
+      ],
+      "explanation": "We ask the Holy Spirit to help us recognize our sins."
+    },
+    {
+      "front": "What does conscience mean?",
+      "back": "Our inner judgment about right and wrong",
+      "choices": [
+        "Our inner judgment about right and wrong",
+        "A prayer or action after confession",
+        "A firm desire not to sin again",
+        "The sacrament that forgives sins after Baptism"
+      ],
+      "explanation": "We form our conscience by learning God’s laws."
+    },
+    {
+      "front": "Which term means: Sorrow for our sins?",
+      "back": "contrition",
+      "choices": [
+        "Reconciliation",
+        "conscience",
+        "repentance",
+        "contrition"
+      ],
+      "explanation": "We are sorry for hurting others and offending God."
+    },
+    {
+      "front": "Which term means: A firm desire not to sin again?",
+      "back": "repentance",
+      "choices": [
+        "penance",
+        "repentance",
+        "contrition",
+        "Reconciliation"
+      ],
+      "explanation": "We decide to turn away from sin."
+    },
+    {
+      "front": "Which term means: A prayer or action after confession?",
+      "back": "penance",
+      "choices": [
+        "penance",
+        "examination of conscience",
+        "conscience",
+        "Reconciliation"
+      ],
+      "explanation": "It helps repair the harm caused by sin."
+    },
+    {
+      "front": "Which term means: The sacrament that forgives sins after Baptism?",
+      "back": "Reconciliation",
+      "choices": [
+        "penance",
+        "conscience",
+        "contrition",
+        "Reconciliation"
+      ],
+      "explanation": "Jesus heals our friendship with God and the Church."
+    },
+    {
+      "front": "Which term means: Thinking about wrongs we have done and good we failed to do?",
+      "back": "examination of conscience",
+      "choices": [
+        "examination of conscience",
+        "Reconciliation",
+        "contrition",
+        "penance"
+      ],
+      "explanation": "We ask the Holy Spirit to help us recognize our sins."
+    },
+    {
+      "front": "Which term means: Our inner judgment about right and wrong?",
+      "back": "conscience",
+      "choices": [
+        "contrition",
+        "conscience",
+        "examination of conscience",
+        "repentance"
+      ],
+      "explanation": "We form our conscience by learning God’s laws."
+    },
+    {
+      "front": "Who gave the Apostles authority to forgive sins?",
+      "back": "Jesus",
+      "choices": [
+        "Jesus",
+        "The Apostles",
+        "A priest or bishop",
+        "The Holy Spirit"
+      ],
+      "explanation": "Jesus sent the Apostles and gave them authority to forgive sins."
+    },
+    {
+      "front": "Who received authority from Jesus to forgive sins?",
+      "back": "The Apostles",
+      "choices": [
+        "The Apostles",
+        "Jesus",
+        "The Holy Spirit",
+        "A priest or bishop"
+      ],
+      "explanation": "Jesus entrusted this authority to His Apostles."
+    },
+    {
+      "front": "Whom did the Apostles receive when Jesus breathed on them?",
+      "back": "The Holy Spirit",
+      "choices": [
+        "Jesus",
+        "A priest or bishop",
+        "The Apostles",
+        "The Holy Spirit"
+      ],
+      "explanation": "The Holy Spirit also helps us recognize our sins."
+    },
+    {
+      "front": "Who today has authority to forgive sins in Reconciliation?",
+      "back": "A priest or bishop",
+      "choices": [
+        "Jesus",
+        "The Apostles",
+        "The Holy Spirit",
+        "A priest or bishop"
+      ],
+      "explanation": "Jesus is present through the priest."
+    },
+    {
+      "front": "Who helps us know our sins before confession?",
+      "back": "The Holy Spirit",
+      "choices": [
+        "The Holy Spirit",
+        "A priest or bishop",
+        "The Apostles",
+        "Jesus"
+      ],
+      "explanation": "We pray to the Holy Spirit before examining our conscience."
+    },
+    {
+      "front": "Who is present through the priest in Reconciliation?",
+      "back": "Jesus",
+      "choices": [
+        "The Apostles",
+        "The Holy Spirit",
+        "A priest or bishop",
+        "Jesus"
+      ],
+      "explanation": "Jesus forgives and heals us through the sacrament."
+    },
+    {
+      "front": "What helps us examine our consciences?",
+      "back": "The Ten Commandments",
+      "choices": [
+        "The harm done by sin",
+        "Keep them secret",
+        "Our friendship with God and the Church",
+        "The Ten Commandments"
+      ],
+      "explanation": "God’s laws help us recognize right and wrong."
+    },
+    {
+      "front": "What should a priest do with the sins heard in confession?",
+      "back": "Keep them secret",
+      "choices": [
+        "Keep them secret",
+        "The harm done by sin",
+        "It is weakened or lost",
+        "The Ten Commandments"
+      ],
+      "explanation": "A priest is not allowed to tell anyone our confessed sins."
+    },
+    {
+      "front": "What is healed in Reconciliation?",
+      "back": "Our friendship with God and the Church",
+      "choices": [
+        "It is weakened or lost",
+        "The Ten Commandments",
+        "Our friendship with God and the Church",
+        "The harm done by sin"
+      ],
+      "explanation": "The sacrament reconciles us to God and the Church."
+    },
+    {
+      "front": "What does penance help repair?",
+      "back": "The harm done by sin",
+      "choices": [
+        "Our friendship with God and the Church",
+        "It is weakened or lost",
+        "The harm done by sin",
+        "Keep them secret"
+      ],
+      "explanation": "Penance turns our hearts back to God."
+    },
+    {
+      "front": "What happens to grace when we sin?",
+      "back": "It is weakened or lost",
+      "choices": [
+        "Our friendship with God and the Church",
+        "The harm done by sin",
+        "Keep them secret",
+        "It is weakened or lost"
+      ],
+      "explanation": "Sin wounds our souls and hurts our friendship with God."
+    },
+    {
+      "front": "Where did Jesus tell Paul to go?",
+      "back": "Damascus",
+      "choices": [
+        "He baptized Paul",
+        "He became blind",
+        "Damascus",
+        "Persecuting Christians"
+      ],
+      "explanation": "Jesus told Paul to wait there for Ananias."
+    },
+    {
+      "front": "Whom did God send to visit Paul?",
+      "back": "Ananias",
+      "choices": [
+        "Ananias",
+        "Damascus",
+        "He became blind",
+        "Persecuting Christians"
+      ],
+      "explanation": "Ananias healed Paul’s blindness and baptized him."
+    },
+    {
+      "front": "What happened to Paul after the bright light faded?",
+      "back": "He became blind",
+      "choices": [
+        "He baptized Paul",
+        "Damascus",
+        "He became blind",
+        "Ananias"
+      ],
+      "explanation": "His companions led him into the city."
+    },
+    {
+      "front": "What was Paul especially sorry for?",
+      "back": "Persecuting Christians",
+      "choices": [
+        "Persecuting Christians",
+        "Damascus",
+        "He became blind",
+        "Ananias"
+      ],
+      "explanation": "He was determined not to sin this way again."
+    },
+    {
+      "front": "How did Ananias help Paul begin a new life in Christ?",
+      "back": "He baptized Paul",
+      "choices": [
+        "Damascus",
+        "Persecuting Christians",
+        "Ananias",
+        "He baptized Paul"
+      ],
+      "explanation": "Ananias also healed his blindness and taught him about Jesus."
+    },
+    {
+      "front": "What is another name for the Sacrament of Reconciliation?",
+      "back": "Penance",
+      "choices": [
+        "Apologize and ask forgiveness",
+        "The Bible and Church teachings",
+        "Penance",
+        "Act of Contrition"
+      ],
+      "explanation": "Both names refer to the same sacrament."
+    },
+    {
+      "front": "What sacrament comes before forgiveness of sins in Reconciliation?",
+      "back": "Baptism",
+      "choices": [
+        "The Bible and Church teachings",
+        "Penance",
+        "Baptism",
+        "Act of Contrition"
+      ],
+      "explanation": "The chapter teaches that Reconciliation forgives sins after Baptism."
+    },
+    {
+      "front": "Which prayer expresses sorrow for our sins?",
+      "back": "Act of Contrition",
+      "choices": [
+        "Apologize and ask forgiveness",
+        "Baptism",
+        "The Bible and Church teachings",
+        "Act of Contrition"
+      ],
+      "explanation": "In this prayer we say we are sorry and intend to avoid sin."
+    },
+    {
+      "front": "What helps us learn God’s laws?",
+      "back": "The Bible and Church teachings",
+      "choices": [
+        "Act of Contrition",
+        "Apologize and ask forgiveness",
+        "The Bible and Church teachings",
+        "Baptism"
+      ],
+      "explanation": "These help us form our consciences."
+    },
+    {
+      "front": "What should we do after hurting someone?",
+      "back": "Apologize and ask forgiveness",
+      "choices": [
+        "Act of Contrition",
+        "The Bible and Church teachings",
+        "Penance",
+        "Apologize and ask forgiveness"
+      ],
+      "explanation": "An apology and kindness help heal the harm."
+    },
+    {
+      "front": "In the Act of Contrition, what do we say we are for our sins?",
+      "back": "Sorry",
+      "choices": [
+        "Penance",
+        "God",
+        "Jesus Christ",
+        "Sorry"
+      ],
+      "explanation": "We express true sorrow."
+    },
+    {
+      "front": "In the Act of Contrition, whom should we love above all things?",
+      "back": "God",
+      "choices": [
+        "Jesus Christ",
+        "Penance",
+        "God",
+        "Sorry"
+      ],
+      "explanation": "We express our love for God."
+    },
+    {
+      "front": "In the Act of Contrition, what do we intend to do after confession?",
+      "back": "Penance",
+      "choices": [
+        "Sorry",
+        "God",
+        "Penance",
+        "Jesus Christ"
+      ],
+      "explanation": "We intend to repair the harm done by sin."
+    },
+    {
+      "front": "In the Act of Contrition, who suffered and died for us?",
+      "back": "Jesus Christ",
+      "choices": [
+        "Penance",
+        "Jesus Christ",
+        "God",
+        "Sorry"
+      ],
+      "explanation": "We ask God for mercy in Jesus’ name."
+    }
+  ]
+}
