@@ -3,79 +3,13 @@
   "subject": "Religion",
   "cards": [
     {
-      "front": "What does contrition mean?",
-      "back": "Being sorry for your sins and wanting to live better.",
-      "choices": [
-        "A prayerful way of thinking about how we have followed the Ten Commandments.",
-        "Being sorry for your sins and wanting to live better.",
-        "A firm desire not to sin again",
-        "A prayer or an act to make up for sin."
-      ],
-      "explanation": "We are sorry for hurting others and offending God."
-    },
-    {
-      "front": "What does repentance mean?",
-      "back": "A firm desire not to sin again",
-      "choices": [
-        "The Sacrament in which God’s forgiveness for sin is given through the Church.",
-        "A firm desire not to sin again",
-        "A prayerful way of thinking about how we have followed the Ten Commandments.",
-        "A prayer or an act to make up for sin."
-      ],
-      "explanation": "We decide to turn away from sin."
-    },
-    {
-      "front": "What does penance mean?",
-      "back": "A prayer or an act to make up for sin.",
-      "choices": [
-        "A prayer or an act to make up for sin.",
-        "A prayerful way of thinking about how we have followed the Ten Commandments.",
-        "The Sacrament in which God’s forgiveness for sin is given through the Church.",
-        "A firm desire not to sin again"
-      ],
-      "explanation": "It helps repair the harm caused by sin."
-    },
-    {
-      "front": "What is the Sacrament of Penance and Reconciliation?",
-      "back": "The Sacrament in which God’s forgiveness for sin is given through the Church.",
-      "choices": [
-        "God’s gift that helps us make choices about right and wrong.",
-        "Being sorry for your sins and wanting to live better.",
-        "The Sacrament in which God’s forgiveness for sin is given through the Church.",
-        "A firm desire not to sin again"
-      ],
-      "explanation": "Jesus heals our friendship with God and the Church."
-    },
-    {
-      "front": "What does examination of conscience mean?",
-      "back": "A prayerful way of thinking about how we have followed the Ten Commandments.",
-      "choices": [
-        "Being sorry for your sins and wanting to live better.",
-        "A prayer or an act to make up for sin.",
-        "A prayerful way of thinking about how we have followed the Ten Commandments.",
-        "God’s gift that helps us make choices about right and wrong."
-      ],
-      "explanation": "We ask the Holy Spirit to help us recognize our sins."
-    },
-    {
-      "front": "What does conscience mean?",
-      "back": "God’s gift that helps us make choices about right and wrong.",
-      "choices": [
-        "God’s gift that helps us make choices about right and wrong.",
-        "A prayer or an act to make up for sin.",
-        "A firm desire not to sin again",
-        "The Sacrament in which God’s forgiveness for sin is given through the Church."
-      ],
-      "explanation": "We form our conscience by learning God’s laws."
-    },
-    {
       "front": "Which term means: Being sorry for your sins and wanting to live better?",
       "back": "contrition",
       "choices": [
-        "Reconciliation",
-        "conscience",
+        "contrition",
         "repentance",
-        "contrition"
+        "penance",
+        "conscience"
       ],
       "explanation": "We are sorry for hurting others and offending God."
     },
@@ -83,10 +17,10 @@
       "front": "Which term means: A firm desire not to sin again?",
       "back": "repentance",
       "choices": [
-        "penance",
         "repentance",
-        "contrition",
-        "Reconciliation"
+        "examination of conscience",
+        "Sacrament of Penance and Reconciliation",
+        "contrition"
       ],
       "explanation": "We decide to turn away from sin."
     },
@@ -95,9 +29,9 @@
       "back": "penance",
       "choices": [
         "penance",
-        "examination of conscience",
-        "conscience",
-        "Reconciliation"
+        "contrition",
+        "Sacrament of Penance and Reconciliation",
+        "examination of conscience"
       ],
       "explanation": "It helps repair the harm caused by sin."
     },
@@ -105,10 +39,10 @@
       "front": "Which term means: The Sacrament in which God’s forgiveness for sin is given through the Church?",
       "back": "Sacrament of Penance and Reconciliation",
       "choices": [
-        "penance",
-        "conscience",
-        "contrition",
-        "Sacrament of Penance and Reconciliation"
+        "Sacrament of Penance and Reconciliation",
+        "repentance",
+        "Absolution",
+        "penance"
       ],
       "explanation": "Jesus heals our friendship with God and the Church."
     },
@@ -116,10 +50,10 @@
       "front": "Which term means: A prayerful way of thinking about how we have followed the Ten Commandments?",
       "back": "examination of conscience",
       "choices": [
-        "examination of conscience",
-        "Reconciliation",
+        "conscience",
+        "repentance",
         "contrition",
-        "penance"
+        "examination of conscience"
       ],
       "explanation": "We ask the Holy Spirit to help us recognize our sins."
     },
@@ -127,10 +61,10 @@
       "front": "Which term means: God’s gift that helps us make choices about right and wrong?",
       "back": "conscience",
       "choices": [
-        "contrition",
         "conscience",
-        "examination of conscience",
-        "repentance"
+        "Absolution",
+        "penance",
+        "contrition"
       ],
       "explanation": "We form our conscience by learning God’s laws."
     },
@@ -410,24 +344,13 @@
       "explanation": "We ask God for mercy in Jesus’ name."
     },
     {
-      "front": "What does absolution mean?",
-      "back": "Words spoken by the priest during the Sacrament of Penance to grant forgiveness of sins in God’s name.",
-      "choices": [
-        "A prayer or an act to make up for sin.",
-        "A prayerful way of thinking about how we have followed the Ten Commandments.",
-        "Being sorry for your sins and wanting to live better.",
-        "Words spoken by the priest during the Sacrament of Penance to grant forgiveness of sins in God’s name."
-      ],
-      "explanation": "The priest speaks words of forgiveness in God’s name."
-    },
-    {
       "front": "Which term means: Words spoken by the priest during the Sacrament of Penance to grant forgiveness of sins in God’s name?",
       "back": "Absolution",
       "choices": [
-        "Absolution",
-        "Penance",
-        "Examination of Conscience",
-        "Contrition"
+        "contrition",
+        "examination of conscience",
+        "Sacrament of Penance and Reconciliation",
+        "Absolution"
       ],
       "explanation": "Absolution is the granting of forgiveness in God’s name."
     },
