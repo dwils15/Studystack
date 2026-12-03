@@ -401,5 +401,6 @@
       "front": "A bright moon shone over the [lake].\nWhich kind of word answers preposition + WHO or WHAT?\nA. Verb\nB. Object of Preposition\nC. Adjective\nD. Subject Noun (SN)",
       "back": "B. Object of Preposition\nWhy? The object of a preposition is the noun or pronoun that completes the preposition’s meaning. Find the preposition “over.” Ask “Over what?” The answer is “lake,” so “lake” is its object."
     }
-  ]
+  ],
+  "updatedAt": "2026-12-03T18:37:00Z"
 }

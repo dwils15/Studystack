@@ -138,21 +138,41 @@
       "choices": [
         "shoes",
         "shoees",
-        "shoies",
-        "shoe"
+        "shoe",
+        "shoeies"
       ],
-      "explanation": "One shoe; more than one: shoes."
+      "explanation": "One shoe; more than one: shoes.",
+      "learn": {
+        "kind": "grammar",
+        "title": "shoe → shoes",
+        "definition": "One shoe; more than one: shoes.",
+        "explanation": "Add -s to name more than one.",
+        "keys": [
+          "shoes"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of glass?",
       "back": "glasses",
       "choices": [
         "glasses",
-        "glass",
         "glasss",
+        "glass",
         "glassies"
       ],
-      "explanation": "One glass; more than one: glasses."
+      "explanation": "One glass; more than one: glasses.",
+      "learn": {
+        "kind": "grammar",
+        "title": "glass → glasses",
+        "definition": "One glass; more than one: glasses.",
+        "explanation": "Add -es to name more than one.",
+        "keys": [
+          "glasses"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of child?",
@@ -161,9 +181,19 @@
         "children",
         "childs",
         "childes",
-        "childrens"
+        "child"
       ],
-      "explanation": "One child; more than one: children."
+      "explanation": "One child; more than one: children.",
+      "learn": {
+        "kind": "grammar",
+        "title": "child → children",
+        "definition": "One child; more than one: children.",
+        "explanation": "This is an irregular plural. Learn the special form.",
+        "keys": [
+          "children"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of man?",
@@ -172,9 +202,19 @@
         "men",
         "mans",
         "manes",
-        "mens"
+        "man"
       ],
-      "explanation": "One man; more than one: men."
+      "explanation": "One man; more than one: men.",
+      "learn": {
+        "kind": "grammar",
+        "title": "man → men",
+        "definition": "One man; more than one: men.",
+        "explanation": "This is an irregular plural. Learn the special form.",
+        "keys": [
+          "men"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of woman?",
@@ -182,10 +222,20 @@
       "choices": [
         "women",
         "womans",
-        "womanses",
-        "womens"
+        "womanes",
+        "woman"
       ],
-      "explanation": "One woman; more than one: women."
+      "explanation": "One woman; more than one: women.",
+      "learn": {
+        "kind": "grammar",
+        "title": "woman → women",
+        "definition": "One woman; more than one: women.",
+        "explanation": "This is an irregular plural. Learn the special form.",
+        "keys": [
+          "women"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of goose?",
@@ -193,10 +243,20 @@
       "choices": [
         "geese",
         "gooses",
-        "goose",
-        "geeses"
+        "goosees",
+        "goose"
       ],
-      "explanation": "One goose; more than one: geese."
+      "explanation": "One goose; more than one: geese.",
+      "learn": {
+        "kind": "grammar",
+        "title": "goose → geese",
+        "definition": "One goose; more than one: geese.",
+        "explanation": "This is an irregular plural. Learn the special form.",
+        "keys": [
+          "geese"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of fish?",
@@ -204,10 +264,20 @@
       "choices": [
         "fish",
         "fishs",
-        "fishies",
-        "fisheses"
+        "fishes",
+        "fishies"
       ],
-      "explanation": "One fish; more than one: fish."
+      "explanation": "One fish; more than one: fish.",
+      "learn": {
+        "kind": "grammar",
+        "title": "fish → fish",
+        "definition": "One fish; more than one: fish.",
+        "explanation": "This word stays the same in the plural.",
+        "keys": [
+          "fish"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of deer?",
@@ -218,7 +288,17 @@
         "deeres",
         "deeries"
       ],
-      "explanation": "One deer; more than one: deer."
+      "explanation": "One deer; more than one: deer.",
+      "learn": {
+        "kind": "grammar",
+        "title": "deer → deer",
+        "definition": "One deer; more than one: deer.",
+        "explanation": "This word stays the same in the plural.",
+        "keys": [
+          "deer"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What does SN stand for?",
@@ -226,8 +306,8 @@
       "choices": [
         "Subject noun",
         "Verb",
-        "Adjective",
-        "Adverb"
+        "Adverb",
+        "Adjective"
       ],
       "explanation": "Subject noun"
     },
@@ -237,8 +317,8 @@
       "choices": [
         "Verb",
         "Subject noun",
-        "Adjective",
-        "Adverb"
+        "Adverb",
+        "Adjective"
       ],
       "explanation": "Verb"
     },
@@ -247,9 +327,9 @@
       "back": "Adverb",
       "choices": [
         "Adverb",
-        "Adjective",
+        "Subject noun",
         "Verb",
-        "Subject noun"
+        "Adjective"
       ],
       "explanation": "Adverb"
     },
@@ -258,9 +338,9 @@
       "back": "Adjective",
       "choices": [
         "Adjective",
-        "Adverb",
+        "Subject noun",
         "Verb",
-        "Subject noun"
+        "Adverb"
       ],
       "explanation": "Adjective"
     },
@@ -269,9 +349,9 @@
       "back": "Article adjective",
       "choices": [
         "Article adjective",
-        "Adverb",
-        "Adjective",
-        "Subject noun"
+        "Subject noun",
+        "Verb",
+        "Adverb"
       ],
       "explanation": "Article adjective"
     },
@@ -357,9 +437,9 @@
       "back": "goats",
       "choices": [
         "goats",
+        "The",
         "brown",
-        "walked",
-        "slowly"
+        "walked"
       ],
       "explanation": "goats. The subject noun names who or what does the action.",
       "example": {
@@ -394,9 +474,9 @@
       "back": "walked",
       "choices": [
         "walked",
+        "The",
         "brown",
-        "goats",
-        "slowly"
+        "goats"
       ],
       "explanation": "walked. The verb tells the action.",
       "example": {
@@ -431,9 +511,9 @@
       "back": "slowly",
       "choices": [
         "slowly",
+        "The",
         "brown",
-        "goats",
-        "walked"
+        "goats"
       ],
       "explanation": "slowly. The adverb tells how, when or where.",
       "example": {
@@ -468,9 +548,9 @@
       "back": "brown",
       "choices": [
         "brown",
+        "The",
         "goats",
-        "walked",
-        "slowly"
+        "walked"
       ],
       "explanation": "brown. The adjective describes a noun.",
       "example": {
@@ -690,9 +770,9 @@
       "back": "dog",
       "choices": [
         "dog",
+        "The",
         "happy",
-        "ran",
-        "quickly"
+        "ran"
       ],
       "explanation": "dog. The subject noun names who or what does the action.",
       "example": {
@@ -727,9 +807,9 @@
       "back": "ran",
       "choices": [
         "ran",
+        "The",
         "happy",
-        "dog",
-        "quickly"
+        "dog"
       ],
       "explanation": "ran. The verb tells the action.",
       "example": {
@@ -764,9 +844,9 @@
       "back": "happy",
       "choices": [
         "happy",
+        "The",
         "dog",
-        "ran",
-        "quickly"
+        "ran"
       ],
       "explanation": "happy. The adjective describes a noun.",
       "example": {
@@ -801,9 +881,9 @@
       "back": "quickly",
       "choices": [
         "quickly",
+        "The",
         "happy",
-        "dog",
-        "ran"
+        "dog"
       ],
       "explanation": "quickly. The adverb tells how, when or where.",
       "example": {
@@ -975,9 +1055,9 @@
       "back": "near",
       "choices": [
         "near",
+        "The",
         "boy",
-        "walked",
-        "dog"
+        "walked"
       ],
       "explanation": "near — review the preposition and its object in the example.",
       "example": {
@@ -1000,9 +1080,9 @@
       "back": "dog",
       "choices": [
         "dog",
+        "The",
         "boy",
-        "walked",
-        "near"
+        "walked"
       ],
       "explanation": "dog — the noun that completes the prepositional phrase.",
       "example": {
@@ -1050,9 +1130,9 @@
       "back": "under",
       "choices": [
         "under",
+        "The",
         "cat",
-        "slept",
-        "table"
+        "slept"
       ],
       "explanation": "under — review the preposition and its object in the example.",
       "example": {
@@ -1075,9 +1155,9 @@
       "back": "table",
       "choices": [
         "table",
+        "The",
         "cat",
-        "slept",
-        "under"
+        "slept"
       ],
       "explanation": "table — the noun that completes the prepositional phrase.",
       "example": {
@@ -1100,9 +1180,9 @@
       "back": "on",
       "choices": [
         "on",
+        "The",
         "book",
-        "is",
-        "desk"
+        "is"
       ],
       "explanation": "on — review the preposition and its object in the example.",
       "example": {
@@ -1125,9 +1205,9 @@
       "back": "desk",
       "choices": [
         "desk",
+        "The",
         "book",
-        "is",
-        "on"
+        "is"
       ],
       "explanation": "desk — the noun that completes the prepositional phrase.",
       "example": {
@@ -1150,9 +1230,9 @@
       "back": "beside",
       "choices": [
         "beside",
+        "The",
         "girl",
-        "stood",
-        "friend"
+        "stood"
       ],
       "explanation": "beside — review the preposition and its object in the example.",
       "example": {
@@ -1175,9 +1255,9 @@
       "back": "friend",
       "choices": [
         "friend",
+        "The",
         "girl",
-        "stood",
-        "beside"
+        "stood"
       ],
       "explanation": "friend — the noun that completes the prepositional phrase.",
       "example": {
@@ -1200,9 +1280,9 @@
       "back": "behind",
       "choices": [
         "behind",
+        "The",
         "ball",
-        "rolled",
-        "chair"
+        "rolled"
       ],
       "explanation": "behind — review the preposition and its object in the example.",
       "example": {
@@ -1225,9 +1305,9 @@
       "back": "chair",
       "choices": [
         "chair",
+        "The",
         "ball",
-        "rolled",
-        "behind"
+        "rolled"
       ],
       "explanation": "chair — the noun that completes the prepositional phrase.",
       "example": {
@@ -1344,5 +1424,6 @@
       "explanation": "These words have opposite meanings."
     }
   ],
-  "subject": "English Reading"
+  "subject": "English Reading",
+  "updatedAt": "2026-12-03T18:37:00Z"
 }

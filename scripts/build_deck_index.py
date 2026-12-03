@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild decks/index.json from valid deck JSON files (Python standard library only)."""
 import json
+import subprocess
 from pathlib import Path
 folder = Path(__file__).resolve().parents[1] / "decks"
 entries = []
@@ -18,7 +19,18 @@ for path in sorted(folder.glob("*.json")):
             print(f"Skipping {path.name}: no valid question/answer pairs")
             continue
         title = path.stem.replace("-", " ").title() if isinstance(data, list) else str(data.get("title") or data.get("name") or path.stem)
-        entries.append({"title": title, "file": path.name})
+        entry = {"title": title, "file": path.name}
+        if isinstance(data, dict):
+            for key in ('subject', 'uploadedAt', 'updatedAt'):
+                if data.get(key):
+                    entry[key] = data[key]
+        try:
+            history = subprocess.check_output(['git', '-C', str(folder.parent), 'log', '--follow', '--format=%cI', '--', 'decks/' + path.name], text=True, stderr=subprocess.DEVNULL).splitlines()
+            if history:
+                entry.update(uploadedAt=history[-1], updatedAt=history[0])
+        except (OSError, subprocess.CalledProcessError):
+            pass
+        entries.append(entry)
     except (ValueError, UnicodeError, AttributeError) as exc:
         print(f"Skipping {path.name}: {exc}")
 content = json.dumps({"decks": entries}, indent=2, ensure_ascii=False) + "\n"

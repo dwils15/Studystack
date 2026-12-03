@@ -6,67 +6,133 @@
       "front": "Which vocabulary word matches this definition?\nyou act in a way that is good or correct",
       "back": "behave",
       "choices": [
-        "express",
-        "flapping",
         "behave",
-        "feathers"
+        "feathers",
+        "flapping",
+        "express"
       ],
-      "explanation": "When you follow classroom rules, you behave."
+      "explanation": "When you follow classroom rules, you behave.",
+      "learn": {
+        "kind": "vocabulary",
+        "title": "behave",
+        "definition": "you act in a way that is good or correct",
+        "explanation": "Follow rules and act properly.",
+        "example": "You behave when you take turns in class.",
+        "keys": [
+          "behave"
+        ],
+        "icon": "🙂"
+      }
     },
     {
       "front": "Which vocabulary word matches this definition?\nthe soft things that cover a bird’s body",
       "back": "feathers",
       "choices": [
         "feathers",
+        "behave",
         "flapping",
-        "express",
-        "behave"
+        "express"
       ],
-      "explanation": "A bird has feathers on its wings and body."
+      "explanation": "A bird has feathers on its wings and body.",
+      "learn": {
+        "kind": "vocabulary",
+        "title": "feathers",
+        "definition": "the soft things that cover a bird’s body",
+        "explanation": "Feathers cover birds and help many birds fly.",
+        "example": "A duck has feathers on its body.",
+        "keys": [
+          "soft things"
+        ],
+        "icon": "🪶"
+      }
     },
     {
       "front": "Which vocabulary word matches this definition?\nmoving up and down",
       "back": "flapping",
       "choices": [
-        "express",
+        "flapping",
         "behave",
         "feathers",
-        "flapping"
+        "express"
       ],
-      "explanation": "A bird moves its wings up and down when it is flapping them."
+      "explanation": "A bird moves its wings up and down when it is flapping them.",
+      "learn": {
+        "kind": "vocabulary",
+        "title": "flapping",
+        "definition": "moving up and down",
+        "explanation": "Flapping is repeated up-and-down movement.",
+        "example": "A bird is flapping its wings.",
+        "keys": [
+          "up and down"
+        ],
+        "icon": "🐦"
+      }
     },
     {
       "front": "Which vocabulary word matches this definition?\nyou tell or show how you feel about something",
       "back": "express",
       "choices": [
-        "behave",
         "express",
+        "behave",
         "feathers",
         "flapping"
       ],
-      "explanation": "You can express happiness by smiling or telling someone how you feel."
+      "explanation": "You can express happiness by smiling or telling someone how you feel.",
+      "learn": {
+        "kind": "vocabulary",
+        "title": "express",
+        "definition": "you tell or show how you feel about something",
+        "explanation": "Express means show or communicate what you feel.",
+        "example": "You express happiness with a smile.",
+        "keys": [
+          "tell or show"
+        ],
+        "icon": "😊"
+      }
     },
     {
       "front": "Which vocabulary word matches this definition?\na form of writing that expresses imagination or feelings",
       "back": "poem",
       "choices": [
-        "word choice",
         "poem",
         "rhyme",
-        "rhythm"
+        "rhythm",
+        "word choice"
       ],
-      "explanation": "A poem can use words to share feelings or imagined ideas."
+      "explanation": "A poem can use words to share feelings or imagined ideas.",
+      "learn": {
+        "kind": "vocabulary",
+        "title": "poem",
+        "definition": "a form of writing that expresses imagination or feelings",
+        "explanation": "A poem uses words in creative ways.",
+        "example": "A poem can describe a rainy day in a few lines.",
+        "keys": [
+          "imagination or feelings"
+        ],
+        "icon": "📖"
+      }
     },
     {
       "front": "Which vocabulary word matches this definition?\nwords that have the same ending sounds",
       "back": "rhyme",
       "choices": [
-        "rhythm",
+        "rhyme",
         "poem",
-        "word choice",
-        "rhyme"
+        "rhythm",
+        "word choice"
       ],
-      "explanation": "Cat and hat rhyme because their ending sounds match."
+      "explanation": "Cat and hat rhyme because their ending sounds match.",
+      "learn": {
+        "kind": "vocabulary",
+        "title": "rhyme",
+        "definition": "words that have the same ending sounds",
+        "explanation": "Rhyming words share ending sounds.",
+        "example": "Cat and hat rhyme.",
+        "keys": [
+          "same ending sounds"
+        ],
+        "icon": "🎵"
+      }
     },
     {
       "front": "Which vocabulary word matches this definition?\nthe repeating accents, or beats, in a poem",
@@ -77,18 +143,41 @@
         "rhyme",
         "word choice"
       ],
-      "explanation": "You can tap along to the repeating beats in a poem."
+      "explanation": "You can tap along to the repeating beats in a poem.",
+      "learn": {
+        "kind": "vocabulary",
+        "title": "rhythm",
+        "definition": "the repeating accents, or beats, in a poem",
+        "explanation": "Rhythm is the beat you hear in a poem.",
+        "example": "Clap along as you read a poem aloud.",
+        "keys": [
+          "beats"
+        ],
+        "icon": "👏"
+      }
     },
     {
       "front": "Which vocabulary word matches this definition?\nthe use of rich, colorful, exact words",
       "back": "word choice",
       "choices": [
-        "rhyme",
-        "rhythm",
         "word choice",
-        "poem"
+        "poem",
+        "rhyme",
+        "rhythm"
       ],
-      "explanation": "Choosing sparkling instead of nice to describe a star is an example of word choice."
+      "explanation": "Choosing sparkling instead of nice to describe a star is an example of word choice.",
+      "learn": {
+        "kind": "vocabulary",
+        "title": "word choice",
+        "definition": "the use of rich, colorful, exact words",
+        "explanation": "Word choice means choosing words that describe exactly what you mean.",
+        "example": "Instead of big, a writer might say enormous.",
+        "keys": [
+          "rich, colorful, exact words"
+        ],
+        "icon": "✍️"
+      }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-03T18:37:00Z"
 }

@@ -33,57 +33,190 @@
     {
       "front": "Which branch includes Congress?",
       "back": "Legislative",
-      "kind": "government"
+      "kind": "government",
+      "choices": [
+        "Legislative",
+        "Executive",
+        "Judicial"
+      ],
+      "learn": {
+        "kind": "concept",
+        "title": "Legislative",
+        "definition": "Which branch includes Congress?",
+        "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
+        "icon": "🏛️"
+      }
     },
     {
       "front": "Which branch includes Senate?",
       "back": "Legislative",
-      "kind": "government"
+      "kind": "government",
+      "choices": [
+        "Legislative",
+        "Executive",
+        "Judicial"
+      ],
+      "learn": {
+        "kind": "concept",
+        "title": "Legislative",
+        "definition": "Which branch includes Senate?",
+        "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
+        "icon": "🏛️"
+      }
     },
     {
       "front": "Which branch includes House of Representatives?",
       "back": "Legislative",
-      "kind": "government"
+      "kind": "government",
+      "choices": [
+        "Legislative",
+        "Executive",
+        "Judicial"
+      ],
+      "learn": {
+        "kind": "concept",
+        "title": "Legislative",
+        "definition": "Which branch includes House of Representatives?",
+        "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
+        "icon": "🏛️"
+      }
     },
     {
       "front": "Which branch includes President?",
       "back": "Executive",
-      "kind": "government"
+      "kind": "government",
+      "choices": [
+        "Executive",
+        "Legislative",
+        "Judicial"
+      ],
+      "learn": {
+        "kind": "concept",
+        "title": "Executive",
+        "definition": "Which branch includes President?",
+        "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
+        "icon": "🏛️"
+      }
     },
     {
       "front": "Which branch includes Vice President?",
       "back": "Executive",
-      "kind": "government"
+      "kind": "government",
+      "choices": [
+        "Executive",
+        "Legislative",
+        "Judicial"
+      ],
+      "learn": {
+        "kind": "concept",
+        "title": "Executive",
+        "definition": "Which branch includes Vice President?",
+        "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
+        "icon": "🏛️"
+      }
     },
     {
       "front": "Which branch includes Cabinet?",
       "back": "Executive",
-      "kind": "government"
+      "kind": "government",
+      "choices": [
+        "Executive",
+        "Legislative",
+        "Judicial"
+      ],
+      "learn": {
+        "kind": "concept",
+        "title": "Executive",
+        "definition": "Which branch includes Cabinet?",
+        "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
+        "icon": "🏛️"
+      }
     },
     {
       "front": "Which branch includes Supreme Court?",
       "back": "Judicial",
-      "kind": "government"
+      "kind": "government",
+      "choices": [
+        "Judicial",
+        "Legislative",
+        "Executive"
+      ],
+      "learn": {
+        "kind": "concept",
+        "title": "Judicial",
+        "definition": "Which branch includes Supreme Court?",
+        "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
+        "icon": "🏛️"
+      }
     },
     {
       "front": "Which branch includes Federal courts?",
       "back": "Judicial",
-      "kind": "government"
+      "kind": "government",
+      "choices": [
+        "Judicial",
+        "Legislative",
+        "Executive"
+      ],
+      "learn": {
+        "kind": "concept",
+        "title": "Judicial",
+        "definition": "Which branch includes Federal courts?",
+        "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
+        "icon": "🏛️"
+      }
     },
     {
       "front": "What does the Legislative Branch do?",
       "back": "Makes federal laws",
-      "kind": "government"
+      "kind": "government",
+      "choices": [
+        "Makes federal laws",
+        "Carries out federal laws",
+        "Interprets federal laws"
+      ],
+      "learn": {
+        "kind": "concept",
+        "title": "Makes federal laws",
+        "definition": "What does the Legislative Branch do?",
+        "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
+        "icon": "🏛️"
+      }
     },
     {
       "front": "What does the Executive Branch do?",
       "back": "Carries out federal laws",
-      "kind": "government"
+      "kind": "government",
+      "choices": [
+        "Carries out federal laws",
+        "Makes federal laws",
+        "Interprets federal laws"
+      ],
+      "learn": {
+        "kind": "concept",
+        "title": "Carries out federal laws",
+        "definition": "What does the Executive Branch do?",
+        "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
+        "icon": "🏛️"
+      }
     },
     {
       "front": "What does the Judicial Branch do?",
       "back": "Interprets federal laws",
-      "kind": "government"
+      "kind": "government",
+      "choices": [
+        "Interprets federal laws",
+        "Makes federal laws",
+        "Carries out federal laws"
+      ],
+      "learn": {
+        "kind": "concept",
+        "title": "Interprets federal laws",
+        "definition": "What does the Judicial Branch do?",
+        "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
+        "icon": "🏛️"
+      }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-03T18:37:00Z"
 }

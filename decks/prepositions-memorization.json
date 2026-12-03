@@ -3,71 +3,311 @@
   "cards": [
     {
       "front": "Say the preposition group beginning “about, above…”",
-      "back": "about, above, across, after, along, among"
+      "back": "about, above, across, after, along, among",
+      "choices": [
+        "about, above, across, after, along, among",
+        "around, at, before, beside, between, against",
+        "within, without, beneath, through, during, under",
+        "in, into, over, of, off, to"
+      ],
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "about, above, across, after, along, among",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "about, above, across, after, along, among"
+        ]
+      }
     },
     {
       "front": "Say the preposition group beginning “around, at…”",
-      "back": "around, at, before, beside, between, against"
+      "back": "around, at, before, beside, between, against",
+      "choices": [
+        "around, at, before, beside, between, against",
+        "about, above, across, after, along, among",
+        "within, without, beneath, through, during, under",
+        "in, into, over, of, off, to"
+      ],
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "around, at, before, beside, between, against",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "around, at, before, beside, between, against"
+        ]
+      }
     },
     {
       "front": "Say all prepositions from “about” through “against.”",
-      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against"
+      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against",
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "about, above, across, after, along, among\naround, at, before, beside, between, against",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "about, above, across, after, along, among",
+          "around, at, before, beside, between, against"
+        ]
+      }
     },
     {
       "front": "Say the preposition group beginning “within, without…”",
-      "back": "within, without, beneath, through, during, under"
+      "back": "within, without, beneath, through, during, under",
+      "choices": [
+        "within, without, beneath, through, during, under",
+        "about, above, across, after, along, among",
+        "around, at, before, beside, between, against",
+        "in, into, over, of, off, to"
+      ],
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "within, without, beneath, through, during, under",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "within, without, beneath, through, during, under"
+        ]
+      }
     },
     {
       "front": "Say all prepositions from “about” through “under.”",
-      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under"
+      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under",
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "about, above, across, after, along, among",
+          "around, at, before, beside, between, against",
+          "within, without, beneath, through, during, under"
+        ]
+      }
     },
     {
       "front": "Say the preposition group beginning “in, into…”",
-      "back": "in, into, over, of, off, to"
+      "back": "in, into, over, of, off, to",
+      "choices": [
+        "in, into, over, of, off, to",
+        "about, above, across, after, along, among",
+        "around, at, before, beside, between, against",
+        "within, without, beneath, through, during, under"
+      ],
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "in, into, over, of, off, to",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "in, into, over, of, off, to"
+        ]
+      }
     },
     {
       "front": "Say all prepositions from “about” through “to.”",
-      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to"
+      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to",
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "about, above, across, after, along, among",
+          "around, at, before, beside, between, against",
+          "within, without, beneath, through, during, under",
+          "in, into, over, of, off, to"
+        ]
+      }
     },
     {
       "front": "Say the preposition group beginning “toward, up…”",
-      "back": "toward, up, on, near, for, from"
+      "back": "toward, up, on, near, for, from",
+      "choices": [
+        "toward, up, on, near, for, from",
+        "about, above, across, after, along, among",
+        "around, at, before, beside, between, against",
+        "within, without, beneath, through, during, under"
+      ],
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "toward, up, on, near, for, from",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "toward, up, on, near, for, from"
+        ]
+      }
     },
     {
       "front": "Say all prepositions from “about” through “from.”",
-      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to\ntoward, up, on, near, for, from"
+      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to\ntoward, up, on, near, for, from",
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to\ntoward, up, on, near, for, from",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "about, above, across, after, along, among",
+          "around, at, before, beside, between, against",
+          "within, without, beneath, through, during, under",
+          "in, into, over, of, off, to",
+          "toward, up, on, near, for, from"
+        ]
+      }
     },
     {
       "front": "Say the preposition group beginning “except, by…”",
-      "back": "except, by, with, behind, below, down"
+      "back": "except, by, with, behind, below, down",
+      "choices": [
+        "except, by, with, behind, below, down",
+        "about, above, across, after, along, among",
+        "around, at, before, beside, between, against",
+        "within, without, beneath, through, during, under"
+      ],
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "except, by, with, behind, below, down",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "except, by, with, behind, below, down"
+        ]
+      }
     },
     {
       "front": "Say all prepositions from “about” through “down.”",
-      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to\ntoward, up, on, near, for, from\nexcept, by, with, behind, below, down"
+      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to\ntoward, up, on, near, for, from\nexcept, by, with, behind, below, down",
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to\ntoward, up, on, near, for, from\nexcept, by, with, behind, below, down",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "about, above, across, after, along, among",
+          "around, at, before, beside, between, against",
+          "within, without, beneath, through, during, under",
+          "in, into, over, of, off, to",
+          "toward, up, on, near, for, from",
+          "except, by, with, behind, below, down"
+        ]
+      }
     },
     {
       "front": "Say the entire preposition list from memory.",
-      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to\ntoward, up, on, near, for, from\nexcept, by, with, behind, below, down"
+      "back": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to\ntoward, up, on, near, for, from\nexcept, by, with, behind, below, down",
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "about, above, across, after, along, among\naround, at, before, beside, between, against\nwithin, without, beneath, through, during, under\nin, into, over, of, off, to\ntoward, up, on, near, for, from\nexcept, by, with, behind, below, down",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "about, above, across, after, along, among",
+          "around, at, before, beside, between, against",
+          "within, without, beneath, through, during, under",
+          "in, into, over, of, off, to",
+          "toward, up, on, near, for, from",
+          "except, by, with, behind, below, down"
+        ]
+      }
     },
     {
       "front": "What group comes after “along, among”?",
-      "back": "around, at, before, beside, between, against"
+      "back": "around, at, before, beside, between, against",
+      "choices": [
+        "around, at, before, beside, between, against",
+        "about, above, across, after, along, among",
+        "within, without, beneath, through, during, under",
+        "in, into, over, of, off, to"
+      ],
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "around, at, before, beside, between, against",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "around, at, before, beside, between, against"
+        ]
+      }
     },
     {
       "front": "What group comes after “between, against”?",
-      "back": "within, without, beneath, through, during, under"
+      "back": "within, without, beneath, through, during, under",
+      "choices": [
+        "within, without, beneath, through, during, under",
+        "about, above, across, after, along, among",
+        "around, at, before, beside, between, against",
+        "in, into, over, of, off, to"
+      ],
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "within, without, beneath, through, during, under",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "within, without, beneath, through, during, under"
+        ]
+      }
     },
     {
       "front": "What group comes after “during, under”?",
-      "back": "in, into, over, of, off, to"
+      "back": "in, into, over, of, off, to",
+      "choices": [
+        "in, into, over, of, off, to",
+        "about, above, across, after, along, among",
+        "around, at, before, beside, between, against",
+        "within, without, beneath, through, during, under"
+      ],
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "in, into, over, of, off, to",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "in, into, over, of, off, to"
+        ]
+      }
     },
     {
       "front": "What group comes after “off, to”?",
-      "back": "toward, up, on, near, for, from"
+      "back": "toward, up, on, near, for, from",
+      "choices": [
+        "toward, up, on, near, for, from",
+        "about, above, across, after, along, among",
+        "around, at, before, beside, between, against",
+        "within, without, beneath, through, during, under"
+      ],
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "toward, up, on, near, for, from",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "toward, up, on, near, for, from"
+        ]
+      }
     },
     {
       "front": "What group comes after “for, from”?",
-      "back": "except, by, with, behind, below, down"
+      "back": "except, by, with, behind, below, down",
+      "choices": [
+        "except, by, with, behind, below, down",
+        "about, above, across, after, along, among",
+        "around, at, before, beside, between, against",
+        "within, without, beneath, through, during, under"
+      ],
+      "learn": {
+        "kind": "memorization",
+        "title": "Preposition practice",
+        "definition": "except, by, with, behind, below, down",
+        "explanation": "Listen to the words in small groups. Repeat the group aloud, then put the groups together.",
+        "steps": [
+          "except, by, with, behind, below, down"
+        ]
+      }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-03T18:37:00Z"
 }

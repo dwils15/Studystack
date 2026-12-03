@@ -35,112 +35,465 @@
     {
       "front": "What is the plural of toy?",
       "back": "toys",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "toys",
+        "toyes",
+        "toies",
+        "toyies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "toy → toys",
+        "definition": "One toy; more than one: toys.",
+        "explanation": "Add -s to name more than one.",
+        "keys": [
+          "toys"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of gift?",
       "back": "gifts",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "gifts",
+        "giftes",
+        "gift",
+        "gifties"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "gift → gifts",
+        "definition": "One gift; more than one: gifts.",
+        "explanation": "Add -s to name more than one.",
+        "keys": [
+          "gifts"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of book?",
       "back": "books",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "books",
+        "bookes",
+        "book",
+        "bookies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "book → books",
+        "definition": "One book; more than one: books.",
+        "explanation": "Add -s to name more than one.",
+        "keys": [
+          "books"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of ball?",
       "back": "balls",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "balls",
+        "balles",
+        "ball",
+        "ballies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "ball → balls",
+        "definition": "One ball; more than one: balls.",
+        "explanation": "Add -s to name more than one.",
+        "keys": [
+          "balls"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of pencil?",
       "back": "pencils",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "pencils",
+        "penciles",
+        "pencil",
+        "pencilies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "pencil → pencils",
+        "definition": "One pencil; more than one: pencils.",
+        "explanation": "Add -s to name more than one.",
+        "keys": [
+          "pencils"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of lunch?",
       "back": "lunches",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "lunches",
+        "lunchs",
+        "lunch",
+        "lunchies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "lunch → lunches",
+        "definition": "One lunch; more than one: lunches.",
+        "explanation": "Add -es to name more than one.",
+        "keys": [
+          "lunches"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of buzz?",
       "back": "buzzes",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "buzzes",
+        "buzzs",
+        "buzz",
+        "buzzies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "buzz → buzzes",
+        "definition": "One buzz; more than one: buzzes.",
+        "explanation": "Add -es to name more than one.",
+        "keys": [
+          "buzzes"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of box?",
       "back": "boxes",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "boxes",
+        "boxs",
+        "box",
+        "boxies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "box → boxes",
+        "definition": "One box; more than one: boxes.",
+        "explanation": "Add -es to name more than one.",
+        "keys": [
+          "boxes"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of match?",
       "back": "matches",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "matches",
+        "matchs",
+        "match",
+        "matchies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "match → matches",
+        "definition": "One match; more than one: matches.",
+        "explanation": "Add -es to name more than one.",
+        "keys": [
+          "matches"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of torch?",
       "back": "torches",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "torches",
+        "torchs",
+        "torch",
+        "torchies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "torch → torches",
+        "definition": "One torch; more than one: torches.",
+        "explanation": "Add -es to name more than one.",
+        "keys": [
+          "torches"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of bakery?",
       "back": "bakeries",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "bakeries",
+        "bakerys",
+        "bakeryes",
+        "bakeryies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "bakery → bakeries",
+        "definition": "One bakery; more than one: bakeries.",
+        "explanation": "Change consonant + y to -ies.",
+        "keys": [
+          "bakeries"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of berry?",
       "back": "berries",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "berries",
+        "berrys",
+        "berryes",
+        "berryies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "berry → berries",
+        "definition": "One berry; more than one: berries.",
+        "explanation": "Change consonant + y to -ies.",
+        "keys": [
+          "berries"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of story?",
       "back": "stories",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "stories",
+        "storys",
+        "storyes",
+        "storyies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "story → stories",
+        "definition": "One story; more than one: stories.",
+        "explanation": "Change consonant + y to -ies.",
+        "keys": [
+          "stories"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of fairy?",
       "back": "fairies",
-      "kind": "plural"
+      "kind": "plural",
+      "choices": [
+        "fairies",
+        "fairys",
+        "fairyes",
+        "fairyies"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "fairy → fairies",
+        "definition": "One fairy; more than one: fairies.",
+        "explanation": "Change consonant + y to -ies.",
+        "keys": [
+          "fairies"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of mouse?",
       "back": "mice",
-      "kind": "irregular"
+      "kind": "irregular",
+      "choices": [
+        "mice",
+        "mouses",
+        "mousees",
+        "mouse"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "mouse → mice",
+        "definition": "One mouse; more than one: mice.",
+        "explanation": "This is an irregular plural. Learn the special form.",
+        "keys": [
+          "mice"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of goose?",
       "back": "geese",
-      "kind": "irregular"
+      "kind": "irregular",
+      "choices": [
+        "geese",
+        "gooses",
+        "goosees",
+        "goose"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "goose → geese",
+        "definition": "One goose; more than one: geese.",
+        "explanation": "This is an irregular plural. Learn the special form.",
+        "keys": [
+          "geese"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of man?",
       "back": "men",
-      "kind": "irregular"
+      "kind": "irregular",
+      "choices": [
+        "men",
+        "mans",
+        "manes",
+        "man"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "man → men",
+        "definition": "One man; more than one: men.",
+        "explanation": "This is an irregular plural. Learn the special form.",
+        "keys": [
+          "men"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of foot?",
       "back": "feet",
-      "kind": "irregular"
+      "kind": "irregular",
+      "choices": [
+        "feet",
+        "foots",
+        "footes",
+        "foot"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "foot → feet",
+        "definition": "One foot; more than one: feet.",
+        "explanation": "This is an irregular plural. Learn the special form.",
+        "keys": [
+          "feet"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of child?",
       "back": "children",
-      "kind": "irregular"
+      "kind": "irregular",
+      "choices": [
+        "children",
+        "childs",
+        "childes",
+        "child"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "child → children",
+        "definition": "One child; more than one: children.",
+        "explanation": "This is an irregular plural. Learn the special form.",
+        "keys": [
+          "children"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of deer?",
       "back": "deer",
-      "kind": "irregular"
+      "kind": "irregular",
+      "choices": [
+        "deer",
+        "deers",
+        "deeres",
+        "deeries"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "deer → deer",
+        "definition": "One deer; more than one: deer.",
+        "explanation": "This word stays the same in the plural.",
+        "keys": [
+          "deer"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of tooth?",
       "back": "teeth",
-      "kind": "irregular"
+      "kind": "irregular",
+      "choices": [
+        "teeth",
+        "tooths",
+        "toothes",
+        "tooth"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "tooth → teeth",
+        "definition": "One tooth; more than one: teeth.",
+        "explanation": "This is an irregular plural. Learn the special form.",
+        "keys": [
+          "teeth"
+        ],
+        "icon": "🔤"
+      }
     },
     {
       "front": "What is the plural of person?",
       "back": "people",
-      "kind": "irregular"
+      "kind": "irregular",
+      "choices": [
+        "people",
+        "persons",
+        "persones",
+        "person"
+      ],
+      "learn": {
+        "kind": "grammar",
+        "title": "person → people",
+        "definition": "One person; more than one: people.",
+        "explanation": "This is an irregular plural. Learn the special form.",
+        "keys": [
+          "people"
+        ],
+        "icon": "🔤"
+      }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-03T18:37:00Z"
 }

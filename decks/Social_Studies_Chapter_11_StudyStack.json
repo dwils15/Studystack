@@ -1,53 +1,275 @@
 {
-  "title": "Social Studies Chapter 11 \u2014 Vocabulary",
+  "title": "Social Studies Chapter 11 — Vocabulary",
   "cards": [
     {
       "front": "Someone who uses resources to make goods and services",
-      "back": "producer"
+      "back": "producer",
+      "choices": [
+        "producer",
+        "consumer",
+        "service",
+        "good"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "producer",
+        "definition": "Someone who uses resources to make goods and services",
+        "explanation": "Produce means make. A producer uses resources to make goods or provide services.",
+        "example": "A baker uses flour and water to make bread.",
+        "compare": "Both producers and consumers use things. Producers use resources to make something; consumers use what was made.",
+        "keys": [
+          "uses resources",
+          "make goods and services"
+        ],
+        "icon": "🍞"
+      }
     },
     {
       "front": "Someone who buys or uses goods and services",
-      "back": "consumer"
+      "back": "consumer",
+      "choices": [
+        "consumer",
+        "producer",
+        "service",
+        "good"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "consumer",
+        "definition": "Someone who buys or uses goods and services",
+        "explanation": "Consume means use. A consumer buys or uses a good or service.",
+        "example": "A child buys bread and eats it.",
+        "compare": "A producer makes the bread; a consumer buys or uses it. The same person can do both.",
+        "keys": [
+          "buys or uses",
+          "goods and services"
+        ],
+        "icon": "🛒"
+      }
     },
     {
       "front": "Something that people can make or use",
-      "back": "good"
+      "back": "good",
+      "choices": [
+        "good",
+        "service",
+        "resource",
+        "private property"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "good",
+        "definition": "Something that people can make or use",
+        "explanation": "A good is a thing you can make or use.",
+        "example": "A pencil, a loaf of bread, and a toy are goods.",
+        "compare": "A good is a thing; a service is an action someone does for you.",
+        "keys": [
+          "make or use"
+        ],
+        "icon": "🧸"
+      }
     },
     {
       "front": "Something someone does for other people to satisfy their needs and wants",
-      "back": "service"
+      "back": "service",
+      "choices": [
+        "service",
+        "good",
+        "resource",
+        "private property"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "service",
+        "definition": "Something someone does for other people to satisfy their needs and wants",
+        "explanation": "A service is work someone does for another person.",
+        "example": "A barber cuts your hair.",
+        "compare": "A haircut is a service; the scissors are goods.",
+        "keys": [
+          "does for other people"
+        ],
+        "icon": "✂️"
+      }
     },
     {
       "front": "Services brought IN from other countries",
-      "back": "imports"
+      "back": "imports",
+      "choices": [
+        "imports",
+        "exports",
+        "profit",
+        "loss"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "imports",
+        "definition": "Services brought IN from other countries",
+        "explanation": "Import means bring in.",
+        "example": "A store brings products from another country to sell.",
+        "compare": "Imports come IN; exports go OUT.",
+        "keys": [
+          "IN"
+        ],
+        "icon": "📦"
+      }
     },
     {
       "front": "Services sold to another country",
-      "back": "exports"
+      "back": "exports",
+      "choices": [
+        "exports",
+        "imports",
+        "profit",
+        "loss"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "exports",
+        "definition": "Services sold to another country",
+        "explanation": "Export means send out to another country.",
+        "example": "A business sells products to a buyer in another country.",
+        "compare": "Exports go OUT; imports come IN.",
+        "keys": [
+          "sold to another country"
+        ],
+        "icon": "🚢"
+      }
     },
     {
       "front": "Money that is gained",
-      "back": "profit"
+      "back": "profit",
+      "choices": [
+        "profit",
+        "loss",
+        "imports",
+        "exports"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "profit",
+        "definition": "Money that is gained",
+        "explanation": "Profit means you gain money after paying costs.",
+        "example": "You sell a lemonade for $3 after spending $2 to make it. Your profit is $1.",
+        "compare": "Profit is a gain; loss is losing money.",
+        "keys": [
+          "gained"
+        ],
+        "icon": "💰"
+      }
     },
     {
       "front": "Money that is lost",
-      "back": "loss"
+      "back": "loss",
+      "choices": [
+        "loss",
+        "profit",
+        "imports",
+        "exports"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "loss",
+        "definition": "Money that is lost",
+        "explanation": "Loss means you spend more than you earn.",
+        "example": "You spend $3 making lemonade but sell it for $2. You lose $1.",
+        "compare": "Compare money earned with money spent.",
+        "keys": [
+          "lost"
+        ],
+        "icon": "🪙"
+      }
     },
     {
       "front": "An economy in which people and businesses have a lot of freedom to make their own choices",
-      "back": "free enterprise"
+      "back": "free enterprise",
+      "choices": [
+        "free enterprise",
+        "private property",
+        "profit",
+        "loss"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "free enterprise",
+        "definition": "An economy in which people and businesses have a lot of freedom to make their own choices",
+        "explanation": "Free enterprise means people and businesses have freedom to make many economic choices.",
+        "example": "A person decides to open a bakery and customers choose where to shop.",
+        "compare": "Free enterprise is about choices; private property is about ownership.",
+        "keys": [
+          "freedom",
+          "choices"
+        ],
+        "icon": "🏪"
+      }
     },
     {
       "front": "Something that is owned by a person or business",
-      "back": "private property"
+      "back": "private property",
+      "choices": [
+        "private property",
+        "free enterprise",
+        "service",
+        "profit"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "private property",
+        "definition": "Something that is owned by a person or business",
+        "explanation": "Private property belongs to a person or business.",
+        "example": "Your bicycle belongs to you.",
+        "compare": "Ownership is the important clue.",
+        "keys": [
+          "owned"
+        ],
+        "icon": "🚲"
+      }
     },
     {
       "front": "A natural resource that is limited and cannot be replaced for a long time",
-      "back": "nonrenewable resource"
+      "back": "nonrenewable resource",
+      "choices": [
+        "nonrenewable resource",
+        "renewable resource",
+        "private property",
+        "service"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "nonrenewable resource",
+        "definition": "A natural resource that is limited and cannot be replaced for a long time",
+        "explanation": "Nonrenewable means nature cannot replace the resource quickly.",
+        "example": "Oil takes a very long time to form.",
+        "compare": "Renewable resources can be replaced quickly; nonrenewable ones cannot.",
+        "keys": [
+          "limited",
+          "cannot be replaced"
+        ],
+        "icon": "🛢️"
+      }
     },
     {
       "front": "A natural resource that is unlimited or can be replaced quickly",
-      "back": "renewable resource"
+      "back": "renewable resource",
+      "choices": [
+        "renewable resource",
+        "nonrenewable resource",
+        "private property",
+        "service"
+      ],
+      "learn": {
+        "kind": "vocabulary",
+        "title": "renewable resource",
+        "definition": "A natural resource that is unlimited or can be replaced quickly",
+        "explanation": "Renewable means nature can replace the resource quickly or it is naturally replenished.",
+        "example": "Sunlight and wind are renewable resources.",
+        "compare": "Compare how quickly a resource can be replenished.",
+        "keys": [
+          "unlimited",
+          "replaced quickly"
+        ],
+        "icon": "☀️"
+      }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-03T18:37:00Z"
 }
