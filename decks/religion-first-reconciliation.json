@@ -15,7 +15,7 @@
       "learn": {
         "kind": "concept",
         "title": "The gifts of creation",
-        "definition": "What reminds us of God’s love in Lesson One?",
+        "definition": "God’s gifts of creation remind us of his love.",
         "explanation": "The beautiful world reminds us that God loves us.",
         "icon": "📖"
       }
@@ -33,7 +33,7 @@
       "learn": {
         "kind": "concept",
         "title": "Pray",
-        "definition": "How can we talk to God as a friend?",
+        "definition": "Prayer is talking to God as a friend.",
         "explanation": "Lesson Two teaches us to speak to God in prayer.",
         "icon": "📖"
       }
@@ -51,7 +51,7 @@
       "learn": {
         "kind": "concept",
         "title": "Visit or cheer up the person",
-        "definition": "How can we love as Jesus loves when someone is sick?",
+        "definition": "We can love as Jesus loves by visiting or cheering up someone who is sick.",
         "explanation": "Lesson Three gives examples of kindness to sick people.",
         "icon": "📖"
       }
@@ -69,7 +69,7 @@
       "learn": {
         "kind": "concept",
         "title": "Do loving acts for others",
-        "definition": "What does the Good Samaritan lesson encourage?",
+        "definition": "The Good Samaritan teaches us to do loving acts for others.",
         "explanation": "We can share, help and forgive.",
         "icon": "📖"
       }
@@ -87,7 +87,7 @@
       "learn": {
         "kind": "concept",
         "title": "Returned the money he had stolen",
-        "definition": "What did Zacchaeus do after Jesus forgave him?",
+        "definition": "After Jesus forgave Zacchaeus, he returned the money he had stolen.",
         "explanation": "He wanted to begin again and make things right.",
         "icon": "📖"
       }
@@ -105,7 +105,7 @@
       "learn": {
         "kind": "concept",
         "title": "Welcomed him home",
-        "definition": "What did the father do when his lost son returned?",
+        "definition": "The father welcomed his lost son home.",
         "explanation": "The story shows that God welcomes us back.",
         "icon": "📖"
       }
@@ -123,7 +123,7 @@
       "learn": {
         "kind": "concept",
         "title": "At Baptism",
-        "definition": "When do we become members of God’s family?",
+        "definition": "At Baptism we become members of God’s family.",
         "explanation": "Lesson Seven describes the Church as God’s family.",
         "icon": "📖"
       }
@@ -141,7 +141,7 @@
       "learn": {
         "kind": "concept",
         "title": "The Body of Christ",
-        "definition": "What is another name for God’s family?",
+        "definition": "God’s family is also called the Body of Christ.",
         "explanation": "Jesus is the head of the Body of Christ.",
         "icon": "📖"
       }
@@ -158,7 +158,7 @@
       "learn": {
         "kind": "concept",
         "title": "An accident",
-        "definition": "What is accidentally breaking a toy?",
+        "definition": "An accident is something that happens without meaning to, such as breaking a toy.",
         "explanation": "An accident is not a sin simply because something broke.",
         "icon": "📖"
       }
@@ -175,7 +175,7 @@
       "learn": {
         "kind": "concept",
         "title": "A mistake",
-        "definition": "What is getting a math answer wrong without meaning to?",
+        "definition": "A mistake is an error made without intending to do wrong, such as getting a math answer wrong.",
         "explanation": "Mistakes are not sins simply because we get something wrong.",
         "icon": "📖"
       }
@@ -193,7 +193,7 @@
       "learn": {
         "kind": "concept",
         "title": "A sin",
-        "definition": "What is deliberately choosing to do something wrong?",
+        "definition": "A sin is deliberately choosing to do something wrong.",
         "explanation": "Lesson Four distinguishes choices from accidents and mistakes.",
         "icon": "📖"
       }
@@ -211,7 +211,7 @@
       "learn": {
         "kind": "concept",
         "title": "Forgive",
-        "definition": "What should we do when someone hurts our feelings?",
+        "definition": "When someone hurts our feelings, we should forgive them.",
         "explanation": "Jesus teaches us to forgive others.",
         "icon": "📖"
       }
@@ -229,7 +229,7 @@
       "learn": {
         "kind": "concept",
         "title": "Say sorry and make things right",
-        "definition": "What should we do if we hurt someone on purpose?",
+        "definition": "If we hurt someone on purpose, we should say sorry and make things right.",
         "explanation": "We can ask forgiveness and repair harm.",
         "icon": "📖"
       }
@@ -246,8 +246,8 @@
       "explanation": "Lesson Four teaches God’s rules for loving God and others.",
       "learn": {
         "kind": "concept",
-        "title": "Honor no other god but God",
-        "definition": "Which commandment is number 1?",
+        "title": "Commandment 1",
+        "definition": "Honor no other god but God.",
         "explanation": "Lesson Four teaches God’s rules for loving God and others.",
         "icon": "📖"
       }
@@ -264,8 +264,8 @@
       "explanation": "Lesson Four teaches God’s rules for loving God and others.",
       "learn": {
         "kind": "concept",
-        "title": "Do not misuse God’s name",
-        "definition": "Which commandment is number 2?",
+        "title": "Commandment 2",
+        "definition": "Do not misuse God’s name.",
         "explanation": "Lesson Four teaches God’s rules for loving God and others.",
         "icon": "📖"
       }
@@ -282,8 +282,8 @@
       "explanation": "Lesson Four teaches God’s rules for loving God and others.",
       "learn": {
         "kind": "concept",
-        "title": "Keep holy the Sabbath day",
-        "definition": "Which commandment is number 3?",
+        "title": "Commandment 3",
+        "definition": "Keep holy the Sabbath day.",
         "explanation": "Lesson Four teaches God’s rules for loving God and others.",
         "icon": "📖"
       }
@@ -300,8 +300,8 @@
       "explanation": "Lesson Four teaches God’s rules for loving God and others.",
       "learn": {
         "kind": "concept",
-        "title": "Honor your father and mother",
-        "definition": "Which commandment is number 4?",
+        "title": "Commandment 4",
+        "definition": "Honor your father and mother.",
         "explanation": "Lesson Four teaches God’s rules for loving God and others.",
         "icon": "📖"
       }
@@ -318,8 +318,8 @@
       "explanation": "Lesson Four teaches God’s rules for loving God and others.",
       "learn": {
         "kind": "concept",
-        "title": "Do not kill",
-        "definition": "Which commandment is number 5?",
+        "title": "Commandment 5",
+        "definition": "Do not kill.",
         "explanation": "Lesson Four teaches God’s rules for loving God and others.",
         "icon": "📖"
       }
@@ -336,8 +336,8 @@
       "explanation": "Lesson Four teaches God’s rules for loving God and others.",
       "learn": {
         "kind": "concept",
-        "title": "Do not commit adultery",
-        "definition": "Which commandment is number 6?",
+        "title": "Commandment 6",
+        "definition": "Do not commit adultery.",
         "explanation": "Lesson Four teaches God’s rules for loving God and others.",
         "icon": "📖"
       }
@@ -354,8 +354,8 @@
       "explanation": "Lesson Four teaches God’s rules for loving God and others.",
       "learn": {
         "kind": "concept",
-        "title": "Do not steal",
-        "definition": "Which commandment is number 7?",
+        "title": "Commandment 7",
+        "definition": "Do not steal.",
         "explanation": "Lesson Four teaches God’s rules for loving God and others.",
         "icon": "📖"
       }
@@ -372,8 +372,8 @@
       "explanation": "Lesson Four teaches God’s rules for loving God and others.",
       "learn": {
         "kind": "concept",
-        "title": "Do not bear false witness",
-        "definition": "Which commandment is number 8?",
+        "title": "Commandment 8",
+        "definition": "Do not bear false witness.",
         "explanation": "Lesson Four teaches God’s rules for loving God and others.",
         "icon": "📖"
       }
@@ -390,8 +390,8 @@
       "explanation": "Lesson Four teaches God’s rules for loving God and others.",
       "learn": {
         "kind": "concept",
-        "title": "Do not covet your neighbor’s wife",
-        "definition": "Which commandment is number 9?",
+        "title": "Commandment 9",
+        "definition": "Do not covet your neighbor’s wife.",
         "explanation": "Lesson Four teaches God’s rules for loving God and others.",
         "icon": "📖"
       }
@@ -408,8 +408,8 @@
       "explanation": "Lesson Four teaches God’s rules for loving God and others.",
       "learn": {
         "kind": "concept",
-        "title": "Do not covet your neighbor’s goods",
-        "definition": "Which commandment is number 10?",
+        "title": "Commandment 10",
+        "definition": "Do not covet your neighbor’s goods.",
         "explanation": "Lesson Four teaches God’s rules for loving God and others.",
         "icon": "📖"
       }
@@ -426,8 +426,8 @@
       "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
       "learn": {
         "kind": "concept",
-        "title": "Make the Sign of the Cross with Father",
-        "definition": "What is step 1 in the packet’s seven steps of Reconciliation?",
+        "title": "Reconciliation: step 1",
+        "definition": "Make the Sign of the Cross with Father.",
         "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
         "icon": "📖"
       }
@@ -444,8 +444,8 @@
       "explanation": "The packet says the Bible reading may happen, rather than requiring it.",
       "learn": {
         "kind": "concept",
-        "title": "Listen if Father reads from the Bible",
-        "definition": "What is step 2 in the packet’s seven steps of Reconciliation?",
+        "title": "Reconciliation: step 2",
+        "definition": "Listen if Father reads from the Bible.",
         "explanation": "The packet says the Bible reading may happen, rather than requiring it.",
         "icon": "📖"
       }
@@ -462,8 +462,8 @@
       "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
       "learn": {
         "kind": "concept",
-        "title": "Confess your sins to Father",
-        "definition": "What is step 3 in the packet’s seven steps of Reconciliation?",
+        "title": "Reconciliation: step 3",
+        "definition": "Confess your sins to Father.",
         "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
         "icon": "📖"
       }
@@ -480,8 +480,8 @@
       "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
       "learn": {
         "kind": "concept",
-        "title": "Receive your penance",
-        "definition": "What is step 4 in the packet’s seven steps of Reconciliation?",
+        "title": "Reconciliation: step 4",
+        "definition": "Receive your penance.",
         "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
         "icon": "📖"
       }
@@ -498,8 +498,8 @@
       "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
       "learn": {
         "kind": "concept",
-        "title": "Say an Act of Contrition",
-        "definition": "What is step 5 in the packet’s seven steps of Reconciliation?",
+        "title": "Reconciliation: step 5",
+        "definition": "Say an Act of Contrition.",
         "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
         "icon": "📖"
       }
@@ -516,8 +516,8 @@
       "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
       "learn": {
         "kind": "concept",
-        "title": "Receive absolution",
-        "definition": "What is step 6 in the packet’s seven steps of Reconciliation?",
+        "title": "Reconciliation: step 6",
+        "definition": "Receive absolution.",
         "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
         "icon": "📖"
       }
@@ -534,8 +534,8 @@
       "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
       "learn": {
         "kind": "concept",
-        "title": "Thank Jesus for forgiveness with Father",
-        "definition": "What is step 7 in the packet’s seven steps of Reconciliation?",
+        "title": "Reconciliation: step 7",
+        "definition": "Thank Jesus for forgiveness with Father.",
         "explanation": "Review this step in Lesson Eight, Seven Steps to Reconciliation.",
         "icon": "📖"
       }
@@ -551,11 +551,22 @@
       ],
       "explanation": "This is step three in the packet.",
       "learn": {
-        "kind": "concept",
+        "kind": "vocabulary",
         "title": "Confession",
-        "definition": "What is it called when we tell our sins to Father?",
+        "definition": "Telling our sins to Father",
         "explanation": "This is step three in the packet.",
-        "icon": "📖"
+        "icon": "📖",
+        "example": "We honestly tell the priest our sins."
+      },
+      "practice": {
+        "prompt": "Telling our sins to Father.\nWhat is the word?",
+        "answer": "Confession",
+        "choices": [
+          "Confession",
+          "Penance",
+          "Act of Contrition",
+          "Absolution"
+        ]
       }
     },
     {
@@ -569,11 +580,22 @@
       ],
       "explanation": "This is step four.",
       "learn": {
-        "kind": "concept",
+        "kind": "vocabulary",
         "title": "Penance",
-        "definition": "What is the special action or prayer Father gives us?",
+        "definition": "The special action or prayer Father gives us",
         "explanation": "This is step four.",
-        "icon": "📖"
+        "icon": "📖",
+        "example": "Penance helps repair the harm done by sin."
+      },
+      "practice": {
+        "prompt": "The special action or prayer Father gives us.\nWhat is the word?",
+        "answer": "Penance",
+        "choices": [
+          "Penance",
+          "Confession",
+          "Act of Contrition",
+          "Absolution"
+        ]
       }
     },
     {
@@ -587,11 +609,22 @@
       ],
       "explanation": "This is step five.",
       "learn": {
-        "kind": "concept",
+        "kind": "vocabulary",
         "title": "Act of Contrition",
-        "definition": "What prayer tells Jesus we are sorry?",
+        "definition": "The prayer that tells Jesus we are sorry",
         "explanation": "This is step five.",
-        "icon": "📖"
+        "icon": "📖",
+        "example": "Contrition means sorrow for sins."
+      },
+      "practice": {
+        "prompt": "The prayer that tells Jesus we are sorry.\nWhat is the word?",
+        "answer": "Act of Contrition",
+        "choices": [
+          "Act of Contrition",
+          "Confession",
+          "Penance",
+          "Absolution"
+        ]
       }
     },
     {
@@ -605,11 +638,22 @@
       ],
       "explanation": "This is step six.",
       "learn": {
-        "kind": "concept",
+        "kind": "vocabulary",
         "title": "Absolution",
-        "definition": "What is the prayer of forgiveness given by Father called?",
+        "definition": "The prayer of forgiveness given by Father",
         "explanation": "This is step six.",
-        "icon": "📖"
+        "icon": "📖",
+        "example": "The priest grants forgiveness in God’s name."
+      },
+      "practice": {
+        "prompt": "The prayer of forgiveness given by Father.\nWhat is the word?",
+        "answer": "Absolution",
+        "choices": [
+          "Absolution",
+          "Confession",
+          "Penance",
+          "Act of Contrition"
+        ]
       }
     }
   ],

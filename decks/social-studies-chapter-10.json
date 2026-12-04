@@ -13,13 +13,21 @@
       "learn": {
         "kind": "vocabulary",
         "title": "Branch",
-        "definition": "What do we call a part of a bigger item or group?",
+        "definition": "A part of a bigger item or group",
         "explanation": "",
         "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
-        "keys": [
-          "laws"
-        ],
-        "icon": "🏛️"
+        "icon": "🏛️",
+        "example": "A tree branch is part of a tree; a government branch is part of government."
+      },
+      "practice": {
+        "prompt": "A part of a bigger item or group.\nWhat is the word?",
+        "answer": "Branch",
+        "choices": [
+          "Branch",
+          "Responsibility",
+          "Leader",
+          "Court"
+        ]
       }
     },
     {
@@ -34,13 +42,21 @@
       "learn": {
         "kind": "vocabulary",
         "title": "Responsibility",
-        "definition": "What do we call a duty or task someone is expected or required to do?",
+        "definition": "A duty or task someone is expected or required to do",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
-        "icon": "🏛️"
+        "icon": "🏛️",
+        "example": "Feeding a pet is a responsibility."
+      },
+      "practice": {
+        "prompt": "A duty or task someone is expected or required to do.\nWhat is the word?",
+        "answer": "Responsibility",
+        "choices": [
+          "Responsibility",
+          "Branch",
+          "Law",
+          "Leader"
+        ]
       }
     },
     {
@@ -53,14 +69,11 @@
         "Oligarchy"
       ],
       "learn": {
-        "kind": "vocabulary",
-        "title": "Democracy",
-        "definition": "What type of government does the United States have?",
+        "kind": "concept",
+        "title": "Government and community",
+        "definition": "The United States has a democracy.",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
         "icon": "🏛️"
       }
     },
@@ -76,13 +89,21 @@
       "learn": {
         "kind": "vocabulary",
         "title": "Separation of powers",
-        "definition": "What divides government powers among three branches?",
+        "definition": "The division of government powers among three branches",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
-        "icon": "🏛️"
+        "icon": "🏛️",
+        "example": "Separate means divide into parts."
+      },
+      "practice": {
+        "prompt": "The division of government powers among three branches.\nWhat is the word?",
+        "answer": "Separation of powers",
+        "choices": [
+          "Separation of powers",
+          "Election of leaders",
+          "Enforcement of laws",
+          "Collection of taxes"
+        ]
       }
     },
     {
@@ -96,13 +117,20 @@
       "learn": {
         "kind": "vocabulary",
         "title": "Legislative branch",
-        "definition": "Which branch of government makes laws?",
+        "definition": "The branch of government that makes laws",
         "explanation": "Legislative means making laws. Congress makes federal laws.",
         "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
-        "keys": [
-          "laws"
-        ],
-        "icon": "🏛️"
+        "icon": "🏛️",
+        "example": "Think of legislators making laws."
+      },
+      "practice": {
+        "prompt": "The branch of government that makes laws.\nWhat is the word?",
+        "answer": "Legislative branch",
+        "choices": [
+          "Legislative branch",
+          "Judicial branch",
+          "Executive branch"
+        ]
       }
     },
     {
@@ -116,13 +144,20 @@
       "learn": {
         "kind": "vocabulary",
         "title": "Judicial branch",
-        "definition": "Which branch of government makes sure laws are fair?",
+        "definition": "The branch of government that makes sure laws are fair",
         "explanation": "Judicial relates to courts. Courts interpret laws.",
         "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
-        "keys": [
-          "laws"
-        ],
-        "icon": "🏛️"
+        "icon": "🏛️",
+        "example": "Think of judges and courts."
+      },
+      "practice": {
+        "prompt": "The branch of government that makes sure laws are fair.\nWhat is the word?",
+        "answer": "Judicial branch",
+        "choices": [
+          "Judicial branch",
+          "Legislative branch",
+          "Executive branch"
+        ]
       }
     },
     {
@@ -136,13 +171,20 @@
       "learn": {
         "kind": "vocabulary",
         "title": "Executive branch",
-        "definition": "Which branch of government carries out and enforces laws?",
+        "definition": "The branch of government that carries out and enforces laws",
         "explanation": "Execute means carry out. The president leads this branch.",
         "compare": "Legislative makes laws; executive carries them out; judicial interprets them.",
-        "keys": [
-          "laws"
-        ],
-        "icon": "🏛️"
+        "icon": "🏛️",
+        "example": "Execute means carry out."
+      },
+      "practice": {
+        "prompt": "The branch of government that carries out and enforces laws.\nWhat is the word?",
+        "answer": "Executive branch",
+        "choices": [
+          "Executive branch",
+          "Legislative branch",
+          "Judicial branch"
+        ]
       }
     },
     {
@@ -155,14 +197,11 @@
         "Governors"
       ],
       "learn": {
-        "kind": "vocabulary",
-        "title": "Representatives",
-        "definition": "Who do people in each state elect to help make laws for the United States?",
+        "kind": "concept",
+        "title": "Government and community",
+        "definition": "People in each state elect representatives to help make laws for the United States.",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
         "icon": "🏛️"
       }
     },
@@ -176,14 +215,11 @@
         "Chief Justice"
       ],
       "learn": {
-        "kind": "vocabulary",
-        "title": "President",
-        "definition": "Who is the head of the executive branch of the U.S. government?",
+        "kind": "concept",
+        "title": "Government and community",
+        "definition": "The president is the head of the executive branch of the U.S. government.",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
         "icon": "🏛️"
       }
     },
@@ -199,13 +235,21 @@
       "learn": {
         "kind": "vocabulary",
         "title": "Enforce",
-        "definition": "What word means making sure rules or laws are obeyed?",
+        "definition": "To make sure rules or laws are obeyed",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
-        "icon": "🏛️"
+        "icon": "🏛️",
+        "example": "A police officer enforces traffic laws."
+      },
+      "practice": {
+        "prompt": "To make sure rules or laws are obeyed.\nWhat is the word?",
+        "answer": "Enforce",
+        "choices": [
+          "Enforce",
+          "Elect",
+          "Create",
+          "Interpret"
+        ]
       }
     },
     {
@@ -220,13 +264,21 @@
       "learn": {
         "kind": "vocabulary",
         "title": "Court",
-        "definition": "What do we call a place where problems related to laws are solved fairly?",
+        "definition": "A place where problems related to laws are solved fairly",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
-        "icon": "🏛️"
+        "icon": "🏛️",
+        "example": "A judge works in a court."
+      },
+      "practice": {
+        "prompt": "A place where problems related to laws are solved fairly.\nWhat is the word?",
+        "answer": "Court",
+        "choices": [
+          "Court",
+          "Congress",
+          "City hall",
+          "State legislature"
+        ]
       }
     },
     {
@@ -239,14 +291,11 @@
         "Representatives"
       ],
       "learn": {
-        "kind": "vocabulary",
-        "title": "Leaders",
-        "definition": "What are mayors, governors, and the president called?",
+        "kind": "concept",
+        "title": "Government and community",
+        "definition": "Mayors, governors and the president are leaders.",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
         "icon": "🏛️"
       }
     },
@@ -260,14 +309,11 @@
         "County"
       ],
       "learn": {
-        "kind": "vocabulary",
-        "title": "Nation",
-        "definition": "What does a president lead?",
+        "kind": "concept",
+        "title": "Government and community",
+        "definition": "A president leads a nation.",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
         "icon": "🏛️"
       }
     },
@@ -281,14 +327,11 @@
         "County"
       ],
       "learn": {
-        "kind": "vocabulary",
-        "title": "State",
-        "definition": "What does a governor lead?",
+        "kind": "concept",
+        "title": "Government and community",
+        "definition": "A governor leads a state.",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
         "icon": "🏛️"
       }
     },
@@ -302,14 +345,11 @@
         "County"
       ],
       "learn": {
-        "kind": "vocabulary",
-        "title": "City",
-        "definition": "What does a mayor lead?",
+        "kind": "concept",
+        "title": "Government and community",
+        "definition": "A mayor leads a city.",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
         "icon": "🏛️"
       }
     },
@@ -323,14 +363,11 @@
         "Government of another state"
       ],
       "learn": {
-        "kind": "vocabulary",
-        "title": "State government",
-        "definition": "Which level of government makes laws that affect Louisiana?",
+        "kind": "concept",
+        "title": "Government and community",
+        "definition": "State government makes laws that affect Louisiana.",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
         "icon": "🏛️"
       }
     },
@@ -344,14 +381,11 @@
         "President"
       ],
       "learn": {
-        "kind": "vocabulary",
-        "title": "Judge",
-        "definition": "Who is in charge of a court?",
+        "kind": "concept",
+        "title": "Government and community",
+        "definition": "A judge is in charge of a court.",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
         "icon": "🏛️"
       }
     },
@@ -365,14 +399,11 @@
         "State courts and federal courts"
       ],
       "learn": {
-        "kind": "vocabulary",
-        "title": "Police and fire departments",
-        "definition": "Which two local departments do mayors manage?",
+        "kind": "concept",
+        "title": "Government and community",
+        "definition": "Mayors manage local police and fire departments.",
         "explanation": "",
         "compare": "",
-        "keys": [
-          "laws"
-        ],
         "icon": "🏛️"
       }
     }

@@ -7,9 +7,9 @@
       "back": "behave",
       "choices": [
         "behave",
-        "feathers",
-        "flapping",
-        "express"
+        "express",
+        "listen",
+        "follow"
       ],
       "explanation": "When you follow classroom rules, you behave.",
       "learn": {
@@ -22,6 +22,16 @@
           "behave"
         ],
         "icon": "🙂"
+      },
+      "practice": {
+        "prompt": "you act in a way that is good or correct.\nWhat is the word?",
+        "answer": "behave",
+        "choices": [
+          "behave",
+          "express",
+          "listen",
+          "follow"
+        ]
       }
     },
     {
@@ -29,9 +39,9 @@
       "back": "feathers",
       "choices": [
         "feathers",
-        "behave",
-        "flapping",
-        "express"
+        "wings",
+        "scales",
+        "fur"
       ],
       "explanation": "A bird has feathers on its wings and body.",
       "learn": {
@@ -44,6 +54,16 @@
           "soft things"
         ],
         "icon": "🪶"
+      },
+      "practice": {
+        "prompt": "the soft things that cover a bird’s body.\nWhat is the word?",
+        "answer": "feathers",
+        "choices": [
+          "feathers",
+          "wings",
+          "scales",
+          "fur"
+        ]
       }
     },
     {
@@ -51,9 +71,9 @@
       "back": "flapping",
       "choices": [
         "flapping",
-        "behave",
-        "feathers",
-        "express"
+        "fluttering",
+        "gliding",
+        "resting"
       ],
       "explanation": "A bird moves its wings up and down when it is flapping them.",
       "learn": {
@@ -66,6 +86,16 @@
           "up and down"
         ],
         "icon": "🐦"
+      },
+      "practice": {
+        "prompt": "moving up and down.\nWhat is the word?",
+        "answer": "flapping",
+        "choices": [
+          "flapping",
+          "fluttering",
+          "gliding",
+          "resting"
+        ]
       }
     },
     {
@@ -74,8 +104,8 @@
       "choices": [
         "express",
         "behave",
-        "feathers",
-        "flapping"
+        "describe",
+        "listen"
       ],
       "explanation": "You can express happiness by smiling or telling someone how you feel.",
       "learn": {
@@ -88,6 +118,16 @@
           "tell or show"
         ],
         "icon": "😊"
+      },
+      "practice": {
+        "prompt": "you tell or show how you feel about something.\nWhat is the word?",
+        "answer": "express",
+        "choices": [
+          "express",
+          "behave",
+          "describe",
+          "listen"
+        ]
       }
     },
     {
@@ -95,9 +135,9 @@
       "back": "poem",
       "choices": [
         "poem",
-        "rhyme",
-        "rhythm",
-        "word choice"
+        "story",
+        "letter",
+        "report"
       ],
       "explanation": "A poem can use words to share feelings or imagined ideas.",
       "learn": {
@@ -110,6 +150,16 @@
           "imagination or feelings"
         ],
         "icon": "📖"
+      },
+      "practice": {
+        "prompt": "a form of writing that expresses imagination or feelings.\nWhat is the word?",
+        "answer": "poem",
+        "choices": [
+          "poem",
+          "story",
+          "letter",
+          "report"
+        ]
       }
     },
     {
@@ -117,9 +167,9 @@
       "back": "rhyme",
       "choices": [
         "rhyme",
-        "poem",
         "rhythm",
-        "word choice"
+        "alliteration",
+        "repetition"
       ],
       "explanation": "Cat and hat rhyme because their ending sounds match.",
       "learn": {
@@ -132,6 +182,16 @@
           "same ending sounds"
         ],
         "icon": "🎵"
+      },
+      "practice": {
+        "prompt": "words that have the same ending sounds.\nWhat is the word?",
+        "answer": "rhyme",
+        "choices": [
+          "rhyme",
+          "rhythm",
+          "alliteration",
+          "repetition"
+        ]
       }
     },
     {
@@ -139,9 +199,9 @@
       "back": "rhythm",
       "choices": [
         "rhythm",
-        "poem",
         "rhyme",
-        "word choice"
+        "word choice",
+        "verse"
       ],
       "explanation": "You can tap along to the repeating beats in a poem.",
       "learn": {
@@ -154,6 +214,16 @@
           "beats"
         ],
         "icon": "👏"
+      },
+      "practice": {
+        "prompt": "the repeating accents, or beats, in a poem.\nWhat is the word?",
+        "answer": "rhythm",
+        "choices": [
+          "rhythm",
+          "rhyme",
+          "word choice",
+          "verse"
+        ]
       }
     },
     {
@@ -161,9 +231,9 @@
       "back": "word choice",
       "choices": [
         "word choice",
-        "poem",
         "rhyme",
-        "rhythm"
+        "rhythm",
+        "sentence order"
       ],
       "explanation": "Choosing sparkling instead of nice to describe a star is an example of word choice.",
       "learn": {
@@ -176,6 +246,16 @@
           "rich, colorful, exact words"
         ],
         "icon": "✍️"
+      },
+      "practice": {
+        "prompt": "the use of rich, colorful, exact words.\nWhat is the word?",
+        "answer": "word choice",
+        "choices": [
+          "word choice",
+          "rhyme",
+          "rhythm",
+          "sentence order"
+        ]
       }
     }
   ],

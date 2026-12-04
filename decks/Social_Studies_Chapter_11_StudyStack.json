@@ -22,6 +22,16 @@
           "make goods and services"
         ],
         "icon": "🍞"
+      },
+      "practice": {
+        "prompt": "Someone who uses resources to make goods and services.\nWhat is the word?",
+        "answer": "producer",
+        "choices": [
+          "producer",
+          "consumer",
+          "service",
+          "good"
+        ]
       }
     },
     {
@@ -45,6 +55,16 @@
           "goods and services"
         ],
         "icon": "🛒"
+      },
+      "practice": {
+        "prompt": "Someone who buys or uses goods and services.\nWhat is the word?",
+        "answer": "consumer",
+        "choices": [
+          "consumer",
+          "producer",
+          "service",
+          "good"
+        ]
       }
     },
     {
@@ -67,6 +87,16 @@
           "make or use"
         ],
         "icon": "🧸"
+      },
+      "practice": {
+        "prompt": "Something that people can make or use.\nWhat is the word?",
+        "answer": "good",
+        "choices": [
+          "good",
+          "service",
+          "resource",
+          "private property"
+        ]
       }
     },
     {
@@ -89,6 +119,16 @@
           "does for other people"
         ],
         "icon": "✂️"
+      },
+      "practice": {
+        "prompt": "Something someone does for other people to satisfy their needs and wants.\nWhat is the word?",
+        "answer": "service",
+        "choices": [
+          "service",
+          "good",
+          "resource",
+          "private property"
+        ]
       }
     },
     {
@@ -111,6 +151,16 @@
           "IN"
         ],
         "icon": "📦"
+      },
+      "practice": {
+        "prompt": "Services brought IN from other countries.\nWhat is the word?",
+        "answer": "imports",
+        "choices": [
+          "imports",
+          "exports",
+          "profit",
+          "loss"
+        ]
       }
     },
     {
@@ -133,6 +183,16 @@
           "sold to another country"
         ],
         "icon": "🚢"
+      },
+      "practice": {
+        "prompt": "Services sold to another country.\nWhat is the word?",
+        "answer": "exports",
+        "choices": [
+          "exports",
+          "imports",
+          "profit",
+          "loss"
+        ]
       }
     },
     {
@@ -155,6 +215,16 @@
           "gained"
         ],
         "icon": "💰"
+      },
+      "practice": {
+        "prompt": "Money that is gained.\nWhat is the word?",
+        "answer": "profit",
+        "choices": [
+          "profit",
+          "loss",
+          "imports",
+          "exports"
+        ]
       }
     },
     {
@@ -177,6 +247,16 @@
           "lost"
         ],
         "icon": "🪙"
+      },
+      "practice": {
+        "prompt": "Money that is lost.\nWhat is the word?",
+        "answer": "loss",
+        "choices": [
+          "loss",
+          "profit",
+          "imports",
+          "exports"
+        ]
       }
     },
     {
@@ -200,6 +280,16 @@
           "choices"
         ],
         "icon": "🏪"
+      },
+      "practice": {
+        "prompt": "An economy in which people and businesses have a lot of freedom to make their own choices.\nWhat is the word?",
+        "answer": "free enterprise",
+        "choices": [
+          "free enterprise",
+          "private property",
+          "profit",
+          "loss"
+        ]
       }
     },
     {
@@ -222,6 +312,16 @@
           "owned"
         ],
         "icon": "🚲"
+      },
+      "practice": {
+        "prompt": "Something that is owned by a person or business.\nWhat is the word?",
+        "answer": "private property",
+        "choices": [
+          "private property",
+          "free enterprise",
+          "service",
+          "profit"
+        ]
       }
     },
     {
@@ -245,6 +345,16 @@
           "cannot be replaced"
         ],
         "icon": "🛢️"
+      },
+      "practice": {
+        "prompt": "A natural resource that is limited and cannot be replaced for a long time.\nWhat is the word?",
+        "answer": "nonrenewable resource",
+        "choices": [
+          "nonrenewable resource",
+          "renewable resource",
+          "private property",
+          "service"
+        ]
       }
     },
     {
@@ -268,6 +378,16 @@
           "replaced quickly"
         ],
         "icon": "☀️"
+      },
+      "practice": {
+        "prompt": "A natural resource that is unlimited or can be replaced quickly.\nWhat is the word?",
+        "answer": "renewable resource",
+        "choices": [
+          "renewable resource",
+          "nonrenewable resource",
+          "private property",
+          "service"
+        ]
       }
     }
   ],

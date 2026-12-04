@@ -11,11 +11,22 @@
         "Sacraments"
       ],
       "learn": {
-        "kind": "concept",
+        "kind": "vocabulary",
         "title": "Beatitudes",
-        "definition": "What do we call attitudes that give us hope for perfect happiness in Heaven?",
+        "definition": "Attitudes that give us hope for perfect happiness in Heaven",
         "explanation": "",
-        "icon": "📖"
+        "icon": "📖",
+        "example": "The Beatitudes teach us how to be happy and holy."
+      },
+      "practice": {
+        "prompt": "Attitudes that give us hope for perfect happiness in Heaven.\nWhat is the word?",
+        "answer": "Beatitudes",
+        "choices": [
+          "Beatitudes",
+          "Virtues",
+          "Commandments",
+          "Sacraments"
+        ]
       }
     },
     {
@@ -28,11 +39,22 @@
         "Penance"
       ],
       "learn": {
-        "kind": "concept",
+        "kind": "vocabulary",
         "title": "Conscience",
-        "definition": "What gift from God is our inner voice that helps us do good and avoid evil?",
+        "definition": "God’s gift of an inner voice that helps us do good and avoid evil",
         "explanation": "",
-        "icon": "📖"
+        "icon": "📖",
+        "example": "Think of the choice between telling the truth and lying."
+      },
+      "practice": {
+        "prompt": "God’s gift of an inner voice that helps us do good and avoid evil.\nWhat is the word?",
+        "answer": "Conscience",
+        "choices": [
+          "Conscience",
+          "Grace",
+          "Virtue",
+          "Penance"
+        ]
       }
     },
     {
@@ -45,11 +67,22 @@
         "Mistake"
       ],
       "learn": {
-        "kind": "concept",
+        "kind": "vocabulary",
         "title": "Venial sin",
-        "definition": "What do we call a less serious sin that hurts our friendship with God?",
+        "definition": "A less serious sin that hurts our friendship with God",
         "explanation": "",
-        "icon": "📖"
+        "icon": "📖",
+        "example": "Venial sin hurts our friendship; mortal sin breaks it."
+      },
+      "practice": {
+        "prompt": "A less serious sin that hurts our friendship with God.\nWhat is the word?",
+        "answer": "Venial sin",
+        "choices": [
+          "Venial sin",
+          "Mortal sin",
+          "Accident",
+          "Mistake"
+        ]
       }
     },
     {
@@ -62,11 +95,22 @@
         "Mistake"
       ],
       "learn": {
-        "kind": "concept",
+        "kind": "vocabulary",
         "title": "Mortal sin",
-        "definition": "What do we call a very serious sin that breaks our friendship with God?",
+        "definition": "A very serious sin that breaks our friendship with God",
         "explanation": "",
-        "icon": "📖"
+        "icon": "📖",
+        "example": "Remember the three requirements: serious matter, knowledge, and deliberate choice."
+      },
+      "practice": {
+        "prompt": "A very serious sin that breaks our friendship with God.\nWhat is the word?",
+        "answer": "Mortal sin",
+        "choices": [
+          "Mortal sin",
+          "Venial sin",
+          "Accident",
+          "Mistake"
+        ]
       }
     },
     {
@@ -79,11 +123,22 @@
         "Holy Orders"
       ],
       "learn": {
-        "kind": "concept",
+        "kind": "vocabulary",
         "title": "Reconciliation",
-        "definition": "What sacrament allows God to forgive our sins after Baptism?",
+        "definition": "The sacrament in which God forgives our sins after Baptism",
         "explanation": "",
-        "icon": "📖"
+        "icon": "📖",
+        "example": "We confess our sins and receive absolution."
+      },
+      "practice": {
+        "prompt": "The sacrament in which God forgives our sins after Baptism.\nWhat is the word?",
+        "answer": "Reconciliation",
+        "choices": [
+          "Reconciliation",
+          "Confirmation",
+          "Eucharist",
+          "Holy Orders"
+        ]
       }
     },
     {
@@ -98,7 +153,7 @@
       "learn": {
         "kind": "concept",
         "title": "Priest or bishop",
-        "definition": "Who hears our confession and gives absolution in Reconciliation?",
+        "definition": "A priest or bishop hears confession and gives absolution in Reconciliation.",
         "explanation": "",
         "icon": "📖"
       }
@@ -115,7 +170,7 @@
       "learn": {
         "kind": "concept",
         "title": "Confessed sins",
-        "definition": "What must a priest keep secret about what someone says during confession?",
+        "definition": "A priest must keep confessed sins secret.",
         "explanation": "",
         "icon": "📖"
       }
@@ -132,7 +187,7 @@
       "learn": {
         "kind": "concept",
         "title": "Beatitudes",
-        "definition": "What teaches us how to be happy and holy?",
+        "definition": "The Beatitudes teach us how to be happy and holy.",
         "explanation": "",
         "icon": "📖"
       }
@@ -149,7 +204,7 @@
       "learn": {
         "kind": "concept",
         "title": "Virtues",
-        "definition": "What does God give us at Baptism to help us become holy?",
+        "definition": "God gives us virtues at Baptism to help us become holy.",
         "explanation": "",
         "icon": "📖"
       }
@@ -166,7 +221,7 @@
       "learn": {
         "kind": "concept",
         "title": "Holiness",
-        "definition": "What do virtues help lead us toward?",
+        "definition": "Virtues help lead us toward holiness.",
         "explanation": "",
         "icon": "📖"
       }
@@ -183,7 +238,7 @@
       "learn": {
         "kind": "concept",
         "title": "Heaven",
-        "definition": "Where does holiness lead us?",
+        "definition": "Holiness leads us toward Heaven.",
         "explanation": "",
         "icon": "📖"
       }
@@ -200,7 +255,7 @@
       "learn": {
         "kind": "concept",
         "title": "Holy Spirit",
-        "definition": "Who do we ask to help us make good choices?",
+        "definition": "We ask the Holy Spirit to help us make good choices.",
         "explanation": "",
         "icon": "📖"
       }
@@ -217,7 +272,7 @@
       "learn": {
         "kind": "concept",
         "title": "Holy character",
-        "definition": "What kind of character does the Holy Spirit help us develop?",
+        "definition": "The Holy Spirit helps us develop holy character.",
         "explanation": "",
         "icon": "📖"
       }
@@ -234,7 +289,7 @@
       "learn": {
         "kind": "concept",
         "title": "Forgive them",
-        "definition": "What should we do when someone hurts us, even if they don't apologize?",
+        "definition": "Forgive people who hurt you, even if they do not apologize.",
         "explanation": "",
         "icon": "📖"
       }
@@ -251,7 +306,7 @@
       "learn": {
         "kind": "concept",
         "title": "Ourselves",
-        "definition": "What should we avoid talking about all the time when following the Beatitudes?",
+        "definition": "Following the Beatitudes means not talking about ourselves all the time.",
         "explanation": "",
         "icon": "📖"
       }
@@ -268,7 +323,7 @@
       "learn": {
         "kind": "concept",
         "title": "Humility",
-        "definition": "Instead of demanding everyone's attention, what should we show?",
+        "definition": "Humility means not demanding everyone’s attention.",
         "explanation": "",
         "icon": "📖"
       }
@@ -285,7 +340,7 @@
       "learn": {
         "kind": "concept",
         "title": "Quiet and patient",
-        "definition": "What kind of voice should we use instead of yelling or screaming?",
+        "definition": "Use a quiet and patient voice instead of yelling.",
         "explanation": "",
         "icon": "📖"
       }
@@ -302,7 +357,7 @@
       "learn": {
         "kind": "concept",
         "title": "Peacemakers",
-        "definition": "What should we be instead of starting fights with others?",
+        "definition": "Be a peacemaker instead of starting fights.",
         "explanation": "",
         "icon": "📖"
       }
@@ -319,7 +374,7 @@
       "learn": {
         "kind": "concept",
         "title": "Our souls",
-        "definition": "What does sin wound?",
+        "definition": "Sin wounds our souls.",
         "explanation": "",
         "icon": "📖"
       }
@@ -336,7 +391,7 @@
       "learn": {
         "kind": "concept",
         "title": "Virtues",
-        "definition": "What can sin weaken or cause us to lose?",
+        "definition": "Sin can weaken virtues or cause us to lose them.",
         "explanation": "",
         "icon": "📖"
       }
@@ -353,7 +408,7 @@
       "learn": {
         "kind": "concept",
         "title": "Three",
-        "definition": "How many requirements must be met for a sin to be mortal?",
+        "definition": "Three requirements must be met for a sin to be mortal.",
         "explanation": "",
         "icon": "📖"
       }
@@ -370,7 +425,7 @@
       "learn": {
         "kind": "concept",
         "title": "Very serious",
-        "definition": "How serious must a sin be to be mortal?",
+        "definition": "Mortal sin involves something very serious.",
         "explanation": "",
         "icon": "📖"
       }
@@ -387,7 +442,7 @@
       "learn": {
         "kind": "concept",
         "title": "It is seriously wrong",
-        "definition": "What must we know about an action for it to be a mortal sin?",
+        "definition": "For a sin to be mortal, we must know the action is seriously wrong.",
         "explanation": "",
         "icon": "📖"
       }
@@ -404,7 +459,7 @@
       "learn": {
         "kind": "concept",
         "title": "On purpose",
-        "definition": "How must we choose to do something for it to be a mortal sin?",
+        "definition": "For a sin to be mortal, we must choose the action on purpose.",
         "explanation": "",
         "icon": "📖"
       }
@@ -421,7 +476,7 @@
       "learn": {
         "kind": "concept",
         "title": "Venial sin",
-        "definition": "Which type of sin is less serious and can distance us from God?",
+        "definition": "Venial sin is less serious but can distance us from God.",
         "explanation": "",
         "icon": "📖"
       }
@@ -438,7 +493,7 @@
       "learn": {
         "kind": "concept",
         "title": "Mortal sin",
-        "definition": "What more serious type of sin can venial sin lead to?",
+        "definition": "Venial sin can lead to mortal sin.",
         "explanation": "",
         "icon": "📖"
       }

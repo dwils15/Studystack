@@ -10,7 +10,23 @@
         "A word that describes a noun.",
         "A word that tells how an action happens."
       ],
-      "explanation": "A person, place, thing, idea, or animal."
+      "explanation": "A person, place, thing, idea, or animal.",
+      "practice": {
+        "prompt": "A person, place, thing, idea, or animal.\nWhat is the word?",
+        "answer": "noun",
+        "choices": [
+          "noun",
+          "verb",
+          "adjective",
+          "adverb"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "noun",
+        "definition": "A person, place, thing, idea, or animal.",
+        "example": "A dog, a school, and kindness are nouns."
+      }
     },
     {
       "front": "What is a common noun?",
@@ -21,7 +37,23 @@
         "A word showing action.",
         "A name for more than one thing."
       ],
-      "explanation": "A general name."
+      "explanation": "A general name.",
+      "practice": {
+        "prompt": "A general name.\nWhat is the word?",
+        "answer": "common noun",
+        "choices": [
+          "common noun",
+          "noun",
+          "verb",
+          "adjective"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "common noun",
+        "definition": "A general name.",
+        "example": "Dog is a general name."
+      }
     },
     {
       "front": "What is a proper noun?",
@@ -32,7 +64,23 @@
         "A word describing a noun.",
         "A word showing action."
       ],
-      "explanation": "A special name."
+      "explanation": "A special name.",
+      "practice": {
+        "prompt": "A special name.\nWhat is the word?",
+        "answer": "proper noun",
+        "choices": [
+          "proper noun",
+          "noun",
+          "verb",
+          "adjective"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "proper noun",
+        "definition": "A special name.",
+        "example": "Baton Rouge is a special name and starts with capital letters."
+      }
     },
     {
       "front": "What kind of letter begins a proper noun?",
@@ -43,7 +91,13 @@
         "A silent letter.",
         "A letter that must be a vowel."
       ],
-      "explanation": "A capital letter."
+      "explanation": "A capital letter.",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "A capital letter."
+      }
     },
     {
       "front": "What is a singular noun?",
@@ -54,7 +108,23 @@
         "Names an action.",
         "Names a description."
       ],
-      "explanation": "Names one."
+      "explanation": "Names one.",
+      "practice": {
+        "prompt": "Names one.\nWhat is the word?",
+        "answer": "singular noun",
+        "choices": [
+          "singular noun",
+          "noun",
+          "verb",
+          "adjective"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "singular noun",
+        "definition": "Names one.",
+        "example": "One cat."
+      }
     },
     {
       "front": "What is a plural noun?",
@@ -65,7 +135,23 @@
         "Names an action.",
         "Names a description."
       ],
-      "explanation": "Names more than one."
+      "explanation": "Names more than one.",
+      "practice": {
+        "prompt": "Names more than one.\nWhat is the word?",
+        "answer": "plural noun",
+        "choices": [
+          "plural noun",
+          "noun",
+          "verb",
+          "adjective"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "plural noun",
+        "definition": "Names more than one.",
+        "example": "Two cats."
+      }
     },
     {
       "front": "What is an irregular plural noun?",
@@ -76,7 +162,23 @@
         "A plural formed by adding -es.",
         "A noun that names only one thing."
       ],
-      "explanation": "A plural that does not follow the usual -s or -es rule."
+      "explanation": "A plural that does not follow the usual -s or -es rule.",
+      "practice": {
+        "prompt": "A plural that does not follow the usual -s or -es rule.\nWhat is the word?",
+        "answer": "irregular plural noun",
+        "choices": [
+          "irregular plural noun",
+          "noun",
+          "verb",
+          "adjective"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "irregular plural noun",
+        "definition": "A plural that does not follow the usual -s or -es rule.",
+        "example": "One child becomes two children."
+      }
     },
     {
       "front": "Is dog a common noun or proper noun?",
@@ -85,7 +187,13 @@
         "Common noun",
         "Proper noun"
       ],
-      "explanation": "Common noun"
+      "explanation": "Common noun",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Common noun"
+      }
     },
     {
       "front": "Is Baton Rouge a common noun or proper noun?",
@@ -94,7 +202,13 @@
         "Proper noun",
         "Common noun"
       ],
-      "explanation": "Proper noun"
+      "explanation": "Proper noun",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Proper noun"
+      }
     },
     {
       "front": "Is teacher a common noun or proper noun?",
@@ -103,7 +217,13 @@
         "Common noun",
         "Proper noun"
       ],
-      "explanation": "Common noun"
+      "explanation": "Common noun",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Common noun"
+      }
     },
     {
       "front": "Is Dr. Kelley a common noun or proper noun?",
@@ -112,7 +232,13 @@
         "Proper noun",
         "Common noun"
       ],
-      "explanation": "Proper noun"
+      "explanation": "Proper noun",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Proper noun"
+      }
     },
     {
       "front": "Is cat singular or plural?",
@@ -121,7 +247,13 @@
         "Singular",
         "Plural"
       ],
-      "explanation": "Singular"
+      "explanation": "Singular",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Singular"
+      }
     },
     {
       "front": "Is cats singular or plural?",
@@ -130,7 +262,13 @@
         "Plural",
         "Singular"
       ],
-      "explanation": "Plural"
+      "explanation": "Plural",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Plural"
+      }
     },
     {
       "front": "What is the plural of shoe?",
@@ -144,9 +282,9 @@
       "explanation": "One shoe; more than one: shoes.",
       "learn": {
         "kind": "grammar",
-        "title": "shoe → shoes",
-        "definition": "One shoe; more than one: shoes.",
-        "explanation": "Add -s to name more than one.",
+        "title": "Plural nouns",
+        "definition": "One: shoe; more than one: shoes.",
+        "explanation": "Notice how the singular form changes to name more than one.",
         "keys": [
           "shoes"
         ],
@@ -165,9 +303,9 @@
       "explanation": "One glass; more than one: glasses.",
       "learn": {
         "kind": "grammar",
-        "title": "glass → glasses",
-        "definition": "One glass; more than one: glasses.",
-        "explanation": "Add -es to name more than one.",
+        "title": "Plural nouns",
+        "definition": "One: glass; more than one: glasses.",
+        "explanation": "Notice how the singular form changes to name more than one.",
         "keys": [
           "glasses"
         ],
@@ -186,9 +324,9 @@
       "explanation": "One child; more than one: children.",
       "learn": {
         "kind": "grammar",
-        "title": "child → children",
-        "definition": "One child; more than one: children.",
-        "explanation": "This is an irregular plural. Learn the special form.",
+        "title": "Plural nouns",
+        "definition": "One: child; more than one: children.",
+        "explanation": "Notice how the singular form changes to name more than one.",
         "keys": [
           "children"
         ],
@@ -207,9 +345,9 @@
       "explanation": "One man; more than one: men.",
       "learn": {
         "kind": "grammar",
-        "title": "man → men",
-        "definition": "One man; more than one: men.",
-        "explanation": "This is an irregular plural. Learn the special form.",
+        "title": "Plural nouns",
+        "definition": "One: man; more than one: men.",
+        "explanation": "Notice how the singular form changes to name more than one.",
         "keys": [
           "men"
         ],
@@ -228,9 +366,9 @@
       "explanation": "One woman; more than one: women.",
       "learn": {
         "kind": "grammar",
-        "title": "woman → women",
-        "definition": "One woman; more than one: women.",
-        "explanation": "This is an irregular plural. Learn the special form.",
+        "title": "Plural nouns",
+        "definition": "One: woman; more than one: women.",
+        "explanation": "Notice how the singular form changes to name more than one.",
         "keys": [
           "women"
         ],
@@ -249,9 +387,9 @@
       "explanation": "One goose; more than one: geese.",
       "learn": {
         "kind": "grammar",
-        "title": "goose → geese",
-        "definition": "One goose; more than one: geese.",
-        "explanation": "This is an irregular plural. Learn the special form.",
+        "title": "Plural nouns",
+        "definition": "One: goose; more than one: geese.",
+        "explanation": "Notice how the singular form changes to name more than one.",
         "keys": [
           "geese"
         ],
@@ -270,9 +408,9 @@
       "explanation": "One fish; more than one: fish.",
       "learn": {
         "kind": "grammar",
-        "title": "fish → fish",
-        "definition": "One fish; more than one: fish.",
-        "explanation": "This word stays the same in the plural.",
+        "title": "Plural nouns",
+        "definition": "One: fish; more than one: fish.",
+        "explanation": "Notice how the singular form changes to name more than one.",
         "keys": [
           "fish"
         ],
@@ -291,9 +429,9 @@
       "explanation": "One deer; more than one: deer.",
       "learn": {
         "kind": "grammar",
-        "title": "deer → deer",
-        "definition": "One deer; more than one: deer.",
-        "explanation": "This word stays the same in the plural.",
+        "title": "Plural nouns",
+        "definition": "One: deer; more than one: deer.",
+        "explanation": "Notice how the singular form changes to name more than one.",
         "keys": [
           "deer"
         ],
@@ -309,7 +447,13 @@
         "Adverb",
         "Adjective"
       ],
-      "explanation": "Subject noun"
+      "explanation": "Subject noun",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Subject noun"
+      }
     },
     {
       "front": "What does V stand for?",
@@ -320,7 +464,13 @@
         "Adverb",
         "Adjective"
       ],
-      "explanation": "Verb"
+      "explanation": "Verb",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Verb"
+      }
     },
     {
       "front": "What does Adv stand for?",
@@ -331,7 +481,13 @@
         "Verb",
         "Adjective"
       ],
-      "explanation": "Adverb"
+      "explanation": "Adverb",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Adverb"
+      }
     },
     {
       "front": "What does Adj stand for?",
@@ -342,7 +498,13 @@
         "Verb",
         "Adverb"
       ],
-      "explanation": "Adjective"
+      "explanation": "Adjective",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Adjective"
+      }
     },
     {
       "front": "What does A stand for in sentence classification?",
@@ -353,7 +515,13 @@
         "Verb",
         "Adverb"
       ],
-      "explanation": "Article adjective"
+      "explanation": "Article adjective",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Article adjective"
+      }
     },
     {
       "front": "What is Pattern 1?",
@@ -364,7 +532,13 @@
         "SN SN",
         "V V"
       ],
-      "explanation": "SN V"
+      "explanation": "SN V",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "SN V"
+      }
     },
     {
       "front": "Which three questions do adverbs answer?",
@@ -375,7 +549,13 @@
         "What? or Whom?",
         "Who? or What?"
       ],
-      "explanation": "How? When? Where?"
+      "explanation": "How? When? Where?",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "How? When? Where?"
+      }
     },
     {
       "front": "Which three questions do adjectives answer?",
@@ -386,7 +566,13 @@
         "What? or Whom?",
         "Who? or What?"
       ],
-      "explanation": "What kind? Which one? How many?"
+      "explanation": "What kind? Which one? How many?",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "What kind? Which one? How many?"
+      }
     },
     {
       "front": "What are the three article adjectives?",
@@ -397,7 +583,13 @@
         "in, on, at",
         "and, but, or"
       ],
-      "explanation": "a, an, the"
+      "explanation": "a, an, the",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "a, an, the"
+      }
     },
     {
       "front": "What is a verb?",
@@ -408,7 +600,23 @@
         "A word that names a person or thing.",
         "A word that tells how an action happens."
       ],
-      "explanation": "A word that tells what someone or something does."
+      "explanation": "A word that tells what someone or something does.",
+      "practice": {
+        "prompt": "A word that tells what someone or something does.\nWhat is the word?",
+        "answer": "verb",
+        "choices": [
+          "verb",
+          "noun",
+          "adjective",
+          "adverb"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "verb",
+        "definition": "A word that tells what someone or something does.",
+        "example": "In “The dog runs,” runs tells what the dog does."
+      }
     },
     {
       "front": "What is an adjective?",
@@ -419,7 +627,23 @@
         "A word that names a thing.",
         "A word that tells when an action happens."
       ],
-      "explanation": "A word that describes a noun."
+      "explanation": "A word that describes a noun.",
+      "practice": {
+        "prompt": "A word that describes a noun.\nWhat is the word?",
+        "answer": "adjective",
+        "choices": [
+          "adjective",
+          "noun",
+          "verb",
+          "adverb"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "adjective",
+        "definition": "A word that describes a noun.",
+        "example": "In “the brown dog,” brown describes dog."
+      }
     },
     {
       "front": "What is an adverb?",
@@ -430,7 +654,23 @@
         "A word that names a person or thing.",
         "A word that shows action."
       ],
-      "explanation": "A word that tells how, when, or where."
+      "explanation": "A word that tells how, when, or where.",
+      "practice": {
+        "prompt": "A word that tells how, when, or where.\nWhat is the word?",
+        "answer": "adverb",
+        "choices": [
+          "adverb",
+          "noun",
+          "verb",
+          "adjective"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "adverb",
+        "definition": "A word that tells how, when, or where.",
+        "example": "In “runs quickly,” quickly tells how."
+      }
     },
     {
       "front": "In “The brown goats walked slowly,” what is the subject noun?",
@@ -467,6 +707,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The brown goats walked slowly",
+        "explanation": "goats. The subject noun names who or what does the action.",
+        "example": "The answer in this example is goats."
       }
     },
     {
@@ -504,6 +751,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The brown goats walked slowly",
+        "explanation": "walked. The verb tells the action.",
+        "example": "The answer in this example is walked."
       }
     },
     {
@@ -541,6 +795,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The brown goats walked slowly",
+        "explanation": "slowly. The adverb tells how, when or where.",
+        "example": "The answer in this example is slowly."
       }
     },
     {
@@ -578,6 +839,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The brown goats walked slowly",
+        "explanation": "brown. The adjective describes a noun.",
+        "example": "The answer in this example is brown."
       }
     },
     {
@@ -615,6 +883,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The brown goats walked slowly",
+        "explanation": "The. The article adjective is one of a, an, the.",
+        "example": "The answer in this example is The."
       }
     },
     {
@@ -652,6 +927,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The brown goats walked slowly",
+        "explanation": "",
+        "example": "The answer in this example is SN V."
       }
     },
     {
@@ -689,6 +971,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "",
+        "explanation": "What walked slowly?. The subject noun names who or what does the action.",
+        "example": "The answer in this example is What walked slowly?."
       }
     },
     {
@@ -726,6 +1015,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "",
+        "explanation": "Walked how?. The adverb tells how, when or where.",
+        "example": "The answer in this example is Walked how?."
       }
     },
     {
@@ -763,6 +1059,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "",
+        "explanation": "What kind of goats?. The adjective describes a noun.",
+        "example": "The answer in this example is What kind of goats?."
       }
     },
     {
@@ -800,6 +1103,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The happy dog ran quickly",
+        "explanation": "dog. The subject noun names who or what does the action.",
+        "example": "The answer in this example is dog."
       }
     },
     {
@@ -837,6 +1147,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The happy dog ran quickly",
+        "explanation": "ran. The verb tells the action.",
+        "example": "The answer in this example is ran."
       }
     },
     {
@@ -874,6 +1191,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The happy dog ran quickly",
+        "explanation": "happy. The adjective describes a noun.",
+        "example": "The answer in this example is happy."
       }
     },
     {
@@ -911,6 +1235,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The happy dog ran quickly",
+        "explanation": "quickly. The adverb tells how, when or where.",
+        "example": "The answer in this example is quickly."
       }
     },
     {
@@ -948,6 +1279,13 @@
           }
         ],
         "note": "Pattern 1: SN V."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The happy dog ran quickly",
+        "explanation": "The. The article adjective is one of a, an, the.",
+        "example": "The answer in this example is The."
       }
     },
     {
@@ -973,6 +1311,22 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "practice": {
+        "prompt": "A word that connects words and shows a relationship.\nWhat is the word?",
+        "answer": "preposition",
+        "choices": [
+          "preposition",
+          "noun",
+          "verb",
+          "adjective"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "preposition",
+        "definition": "A word that connects words and shows a relationship.",
+        "example": "In “under the table,” under shows the relationship and table is its object."
       }
     },
     {
@@ -998,6 +1352,12 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Preposition — review the preposition and its object in the example."
       }
     },
     {
@@ -1023,6 +1383,12 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Object of the preposition — review the preposition and its object in the example."
       }
     },
     {
@@ -1048,6 +1414,12 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Ask what or whom after the preposition to find its object."
       }
     },
     {
@@ -1073,6 +1445,13 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The boy walked near the dog",
+        "explanation": "near — review the preposition and its object in the example.",
+        "example": "The answer in this example is near."
       }
     },
     {
@@ -1098,6 +1477,13 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The boy walked near the dog",
+        "explanation": "dog — the noun that completes the prepositional phrase.",
+        "example": "The answer in this example is dog."
       }
     },
     {
@@ -1123,6 +1509,13 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "",
+        "explanation": "Near what? — review the preposition and its object in the example.",
+        "example": "The answer in this example is Near what?."
       }
     },
     {
@@ -1148,6 +1541,13 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The cat slept under the table",
+        "explanation": "under — review the preposition and its object in the example.",
+        "example": "The answer in this example is under."
       }
     },
     {
@@ -1173,6 +1573,13 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The cat slept under the table",
+        "explanation": "table — the noun that completes the prepositional phrase.",
+        "example": "The answer in this example is table."
       }
     },
     {
@@ -1198,6 +1605,13 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The book is on the desk",
+        "explanation": "on — review the preposition and its object in the example.",
+        "example": "The answer in this example is on."
       }
     },
     {
@@ -1223,6 +1637,13 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The book is on the desk",
+        "explanation": "desk — the noun that completes the prepositional phrase.",
+        "example": "The answer in this example is desk."
       }
     },
     {
@@ -1248,6 +1669,13 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The girl stood beside her friend",
+        "explanation": "beside — review the preposition and its object in the example.",
+        "example": "The answer in this example is beside."
       }
     },
     {
@@ -1273,6 +1701,13 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The girl stood beside her friend",
+        "explanation": "friend — the noun that completes the prepositional phrase.",
+        "example": "The answer in this example is friend."
       }
     },
     {
@@ -1298,6 +1733,13 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The ball rolled behind the chair",
+        "explanation": "behind — review the preposition and its object in the example.",
+        "example": "The answer in this example is behind."
       }
     },
     {
@@ -1323,6 +1765,13 @@
           }
         ],
         "note": "Prepositional phrase: over the fence."
+      },
+      "learn": {
+        "kind": "grammar",
+        "title": "Sentence study",
+        "definition": "The ball rolled behind the chair",
+        "explanation": "chair — the noun that completes the prepositional phrase.",
+        "example": "The answer in this example is chair."
       }
     },
     {
@@ -1334,7 +1783,23 @@
         "The driver of a train.",
         "The place where a ship stops."
       ],
-      "explanation": "Goods carried by a plane, train, or ship."
+      "explanation": "Goods carried by a plane, train, or ship.",
+      "practice": {
+        "prompt": "Goods carried by a plane, train, or ship.\nWhat is the word?",
+        "answer": "cargo",
+        "choices": [
+          "cargo",
+          "synonyms",
+          "antonyms",
+          "freight"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "cargo",
+        "definition": "Goods carried by a plane, train, or ship.",
+        "example": "Toys carried on a ship are cargo."
+      }
     },
     {
       "front": "In “The cargo ship was loaded with toys,” what does cargo mean?",
@@ -1345,7 +1810,13 @@
         "The ship itself.",
         "The cost of shipping."
       ],
-      "explanation": "Goods being carried."
+      "explanation": "Goods being carried.",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "Goods being carried."
+      }
     },
     {
       "front": "What are synonyms?",
@@ -1356,7 +1827,23 @@
         "Words that rhyme.",
         "Words that name actions."
       ],
-      "explanation": "Words with similar meanings."
+      "explanation": "Words with similar meanings.",
+      "practice": {
+        "prompt": "Words with similar meanings.\nWhat is the word?",
+        "answer": "synonyms",
+        "choices": [
+          "synonyms",
+          "cargo",
+          "antonyms",
+          "freight"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "synonyms",
+        "definition": "Words with similar meanings.",
+        "example": "Select and choose have similar meanings."
+      }
     },
     {
       "front": "What are antonyms?",
@@ -1367,7 +1854,23 @@
         "Words that rhyme.",
         "Words that name actions."
       ],
-      "explanation": "Words with opposite meanings."
+      "explanation": "Words with opposite meanings.",
+      "practice": {
+        "prompt": "Words with opposite meanings.\nWhat is the word?",
+        "answer": "antonyms",
+        "choices": [
+          "antonyms",
+          "cargo",
+          "synonyms",
+          "freight"
+        ]
+      },
+      "learn": {
+        "kind": "vocabulary",
+        "title": "antonyms",
+        "definition": "Words with opposite meanings.",
+        "example": "Long and short have opposite meanings."
+      }
     },
     {
       "front": "cargo — freight",
@@ -1376,7 +1879,13 @@
         "Synonym",
         "Antonym"
       ],
-      "explanation": "These words have similar meanings."
+      "explanation": "These words have similar meanings.",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "These words have similar meanings."
+      }
     },
     {
       "front": "select — choose",
@@ -1385,7 +1894,13 @@
         "Synonym",
         "Antonym"
       ],
-      "explanation": "These words have similar meanings."
+      "explanation": "These words have similar meanings.",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "These words have similar meanings."
+      }
     },
     {
       "front": "price — cost",
@@ -1394,7 +1909,13 @@
         "Synonym",
         "Antonym"
       ],
-      "explanation": "These words have similar meanings."
+      "explanation": "These words have similar meanings.",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "These words have similar meanings."
+      }
     },
     {
       "front": "cargo — passengers",
@@ -1403,7 +1924,13 @@
         "Antonym",
         "Synonym"
       ],
-      "explanation": "The study guide contrasts cargo (goods) with passengers (people); these are contrasting categories, not strict dictionary antonyms."
+      "explanation": "The study guide contrasts cargo (goods) with passengers (people); these are contrasting categories, not strict dictionary antonyms.",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "The study guide contrasts cargo (goods) with passengers (people); these are contrasting categories, not strict dictionary antonyms."
+      }
     },
     {
       "front": "long — short",
@@ -1412,7 +1939,13 @@
         "Antonym",
         "Synonym"
       ],
-      "explanation": "These words have opposite meanings."
+      "explanation": "These words have opposite meanings.",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "These words have opposite meanings."
+      }
     },
     {
       "front": "vacant — full",
@@ -1421,7 +1954,13 @@
         "Antonym",
         "Synonym"
       ],
-      "explanation": "These words have opposite meanings."
+      "explanation": "These words have opposite meanings.",
+      "learn": {
+        "kind": "grammar",
+        "title": "Grammar and word study",
+        "definition": "",
+        "explanation": "These words have opposite meanings."
+      }
     }
   ],
   "subject": "English Reading",

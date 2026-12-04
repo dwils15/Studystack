@@ -15,13 +15,20 @@
       "learn": {
         "kind": "vocabulary",
         "title": "contrition",
-        "definition": "Being sorry for your sins and wanting to live better?",
+        "definition": "Being sorry for your sins and wanting to live better",
         "explanation": "We are sorry for hurting others and offending God.",
         "icon": "📖",
-        "keys": [
-          "sorry"
-        ],
         "compare": "Contrition is being sorry; repentance is choosing to turn away from sin; penance is a prayer or action to help repair harm."
+      },
+      "practice": {
+        "prompt": "Being sorry for your sins and wanting to live better.\nWhat is the word?",
+        "answer": "contrition",
+        "choices": [
+          "contrition",
+          "repentance",
+          "penance",
+          "examination of conscience"
+        ]
       }
     },
     {
@@ -37,13 +44,20 @@
       "learn": {
         "kind": "vocabulary",
         "title": "repentance",
-        "definition": "A firm desire not to sin again?",
+        "definition": "A firm desire not to sin again",
         "explanation": "We decide to turn away from sin.",
         "icon": "📖",
-        "keys": [
-          "desire not to sin again"
-        ],
         "compare": "Contrition is being sorry; repentance is choosing to turn away from sin; penance is a prayer or action to help repair harm."
+      },
+      "practice": {
+        "prompt": "A firm desire not to sin again.\nWhat is the word?",
+        "answer": "repentance",
+        "choices": [
+          "repentance",
+          "contrition",
+          "penance",
+          "examination of conscience"
+        ]
       }
     },
     {
@@ -59,14 +73,20 @@
       "learn": {
         "kind": "vocabulary",
         "title": "penance",
-        "definition": "A prayer or an act to make up for sin?",
+        "definition": "A prayer or an act to make up for sin",
         "explanation": "It helps repair the harm caused by sin.",
         "icon": "📖",
-        "keys": [
-          "prayer",
-          "act"
-        ],
         "compare": "Contrition is being sorry; repentance is choosing to turn away from sin; penance is a prayer or action to help repair harm."
+      },
+      "practice": {
+        "prompt": "A prayer or an act to make up for sin.\nWhat is the word?",
+        "answer": "penance",
+        "choices": [
+          "penance",
+          "contrition",
+          "repentance",
+          "examination of conscience"
+        ]
       }
     },
     {
@@ -82,10 +102,19 @@
       "learn": {
         "kind": "vocabulary",
         "title": "Sacrament of Penance and Reconciliation",
-        "definition": "The Sacrament in which God’s forgiveness for sin is given through the Church?",
+        "definition": "The Sacrament in which God’s forgiveness for sin is given through the Church",
         "explanation": "Jesus heals our friendship with God and the Church.",
-        "icon": "📖",
-        "keys": []
+        "icon": "📖"
+      },
+      "practice": {
+        "prompt": "The Sacrament in which God’s forgiveness for sin is given through the Church.\nWhat is the word?",
+        "answer": "Sacrament of Penance and Reconciliation",
+        "choices": [
+          "Sacrament of Penance and Reconciliation",
+          "contrition",
+          "repentance",
+          "penance"
+        ]
       }
     },
     {
@@ -101,10 +130,19 @@
       "learn": {
         "kind": "vocabulary",
         "title": "examination of conscience",
-        "definition": "A prayerful way of thinking about how we have followed the Ten Commandments?",
+        "definition": "A prayerful way of thinking about how we have followed the Ten Commandments",
         "explanation": "We ask the Holy Spirit to help us recognize our sins.",
-        "icon": "📖",
-        "keys": []
+        "icon": "📖"
+      },
+      "practice": {
+        "prompt": "A prayerful way of thinking about how we have followed the Ten Commandments.\nWhat is the word?",
+        "answer": "examination of conscience",
+        "choices": [
+          "examination of conscience",
+          "contrition",
+          "repentance",
+          "penance"
+        ]
       }
     },
     {
@@ -120,11 +158,18 @@
       "learn": {
         "kind": "vocabulary",
         "title": "conscience",
-        "definition": "God’s gift that helps us make choices about right and wrong?",
+        "definition": "God’s gift that helps us make choices about right and wrong",
         "explanation": "We form our conscience by learning God’s laws.",
-        "icon": "📖",
-        "keys": [
-          "right and wrong"
+        "icon": "📖"
+      },
+      "practice": {
+        "prompt": "God’s gift that helps us make choices about right and wrong.\nWhat is the word?",
+        "answer": "conscience",
+        "choices": [
+          "conscience",
+          "contrition",
+          "repentance",
+          "penance"
         ]
       }
     },
@@ -141,7 +186,7 @@
       "learn": {
         "kind": "concept",
         "title": "Jesus",
-        "definition": "Who gave the Apostles authority to forgive sins?",
+        "definition": "Jesus gave the Apostles authority to forgive sins.",
         "explanation": "Jesus sent the Apostles and gave them authority to forgive sins.",
         "icon": "📖"
       }
@@ -159,7 +204,7 @@
       "learn": {
         "kind": "concept",
         "title": "The Apostles",
-        "definition": "Who received authority from Jesus to forgive sins?",
+        "definition": "The Apostles received authority from Jesus to forgive sins.",
         "explanation": "Jesus entrusted this authority to His Apostles.",
         "icon": "📖"
       }
@@ -177,7 +222,7 @@
       "learn": {
         "kind": "concept",
         "title": "The Holy Spirit",
-        "definition": "Whom did the Apostles receive when Jesus breathed on them?",
+        "definition": "The Apostles received the Holy Spirit when Jesus breathed on them.",
         "explanation": "The Holy Spirit also helps us recognize our sins.",
         "icon": "📖"
       }
@@ -195,7 +240,7 @@
       "learn": {
         "kind": "concept",
         "title": "A priest or bishop",
-        "definition": "Who today has authority to forgive sins in Reconciliation?",
+        "definition": "A priest or bishop has authority to forgive sins in Reconciliation today.",
         "explanation": "Jesus is present through the priest.",
         "icon": "📖"
       }
@@ -213,7 +258,7 @@
       "learn": {
         "kind": "concept",
         "title": "The Holy Spirit",
-        "definition": "Who helps us know our sins before confession?",
+        "definition": "The Holy Spirit helps us know our sins before confession.",
         "explanation": "We pray to the Holy Spirit before examining our conscience.",
         "icon": "📖"
       }
@@ -231,7 +276,7 @@
       "learn": {
         "kind": "concept",
         "title": "Jesus",
-        "definition": "Who is present through the priest in Reconciliation?",
+        "definition": "Jesus is present through the priest in Reconciliation.",
         "explanation": "Jesus forgives and heals us through the sacrament.",
         "icon": "📖"
       }
@@ -249,7 +294,7 @@
       "learn": {
         "kind": "concept",
         "title": "The Ten Commandments",
-        "definition": "What helps us examine our consciences?",
+        "definition": "The Ten Commandments help us examine our consciences.",
         "explanation": "God’s laws help us recognize right and wrong.",
         "icon": "📖"
       }
@@ -259,7 +304,7 @@
       "back": "Keep them secret",
       "choices": [
         "Keep them secret",
-        "Tell the person's parents",
+        "Tell the person’s parents",
         "Share them with another priest",
         "Tell others if given permission"
       ],
@@ -267,12 +312,9 @@
       "learn": {
         "kind": "concept",
         "title": "Keep them secret",
-        "definition": "What should a priest do with the sins heard in confession?",
+        "definition": "A priest must keep the sins heard in confession secret.",
         "explanation": "The Seal of Confession means a priest must never reveal sins heard in confession.",
-        "icon": "📖",
-        "keys": [
-          "secret"
-        ]
+        "icon": "📖"
       }
     },
     {
@@ -288,7 +330,7 @@
       "learn": {
         "kind": "concept",
         "title": "Our friendship with God and the Church",
-        "definition": "What is healed in Reconciliation?",
+        "definition": "Reconciliation heals our friendship with God and the Church.",
         "explanation": "The sacrament reconciles us to God and the Church.",
         "icon": "📖"
       }
@@ -306,7 +348,7 @@
       "learn": {
         "kind": "concept",
         "title": "The harm done by sin",
-        "definition": "What does penance help repair?",
+        "definition": "Penance helps repair the harm done by sin.",
         "explanation": "Penance turns our hearts back to God.",
         "icon": "📖"
       }
@@ -324,7 +366,7 @@
       "learn": {
         "kind": "concept",
         "title": "It is weakened or lost",
-        "definition": "What happens to grace when we sin?",
+        "definition": "When we sin, grace is weakened or lost.",
         "explanation": "Sin wounds our souls and hurts our friendship with God.",
         "icon": "📖"
       }
@@ -342,7 +384,7 @@
       "learn": {
         "kind": "concept",
         "title": "Damascus",
-        "definition": "Where did Jesus tell Paul to go?",
+        "definition": "Jesus told Paul to go to Damascus.",
         "explanation": "Jesus told Paul to wait there for Ananias.",
         "icon": "📖"
       }
@@ -360,7 +402,7 @@
       "learn": {
         "kind": "concept",
         "title": "Ananias",
-        "definition": "Whom did God send to visit Paul?",
+        "definition": "God sent Ananias to visit Paul.",
         "explanation": "Ananias healed Paul’s blindness and baptized him.",
         "icon": "📖"
       }
@@ -378,7 +420,7 @@
       "learn": {
         "kind": "concept",
         "title": "He became blind",
-        "definition": "What happened to Paul after the bright light faded?",
+        "definition": "Paul became blind after the bright light faded.",
         "explanation": "His companions led him into the city.",
         "icon": "📖"
       }
@@ -396,7 +438,7 @@
       "learn": {
         "kind": "concept",
         "title": "Persecuting Christians",
-        "definition": "What was Paul especially sorry for?",
+        "definition": "Paul was especially sorry for persecuting Christians.",
         "explanation": "He was determined not to sin this way again.",
         "icon": "📖"
       }
@@ -414,7 +456,7 @@
       "learn": {
         "kind": "concept",
         "title": "He baptized Paul",
-        "definition": "How did Ananias help Paul begin a new life in Christ?",
+        "definition": "Ananias baptized Paul to help him begin a new life in Christ.",
         "explanation": "Ananias also healed his blindness and taught him about Jesus.",
         "icon": "📖"
       }
@@ -432,7 +474,7 @@
       "learn": {
         "kind": "concept",
         "title": "Penance",
-        "definition": "What is another name for the Sacrament of Reconciliation?",
+        "definition": "Penance is another name for the Sacrament of Reconciliation.",
         "explanation": "Both names refer to the same sacrament.",
         "icon": "📖"
       }
@@ -450,7 +492,7 @@
       "learn": {
         "kind": "concept",
         "title": "Baptism",
-        "definition": "What sacrament comes before forgiveness of sins in Reconciliation?",
+        "definition": "Baptism comes before forgiveness of sins in Reconciliation.",
         "explanation": "The chapter teaches that Reconciliation forgives sins after Baptism.",
         "icon": "📖"
       }
@@ -468,7 +510,7 @@
       "learn": {
         "kind": "concept",
         "title": "Act of Contrition",
-        "definition": "Which prayer expresses sorrow for our sins?",
+        "definition": "The Act of Contrition is a prayer expressing sorrow for our sins.",
         "explanation": "In this prayer we say we are sorry and intend to avoid sin.",
         "icon": "📖"
       }
@@ -486,7 +528,7 @@
       "learn": {
         "kind": "concept",
         "title": "The Bible and Church teachings",
-        "definition": "What helps us learn God’s laws?",
+        "definition": "The Bible and Church teachings help us learn God’s laws.",
         "explanation": "These help us form our consciences.",
         "icon": "📖"
       }
@@ -504,7 +546,7 @@
       "learn": {
         "kind": "concept",
         "title": "Apologize and ask forgiveness",
-        "definition": "What should we do after hurting someone?",
+        "definition": "After hurting someone, apologize and ask forgiveness.",
         "explanation": "An apology and kindness help heal the harm.",
         "icon": "📖"
       }
@@ -522,7 +564,7 @@
       "learn": {
         "kind": "concept",
         "title": "Sorry",
-        "definition": "In the Act of Contrition, what do we say we are for our sins?",
+        "definition": "In the Act of Contrition we say we are sorry for our sins.",
         "explanation": "We express true sorrow.",
         "icon": "📖"
       }
@@ -540,7 +582,7 @@
       "learn": {
         "kind": "concept",
         "title": "God",
-        "definition": "In the Act of Contrition, whom should we love above all things?",
+        "definition": "In the Act of Contrition we say we should love God above all things.",
         "explanation": "We express our love for God.",
         "icon": "📖"
       }
@@ -558,7 +600,7 @@
       "learn": {
         "kind": "concept",
         "title": "Penance",
-        "definition": "In the Act of Contrition, what do we intend to do after confession?",
+        "definition": "In the Act of Contrition we intend to do penance after confession.",
         "explanation": "We intend to repair the harm done by sin.",
         "icon": "📖"
       }
@@ -576,7 +618,7 @@
       "learn": {
         "kind": "concept",
         "title": "Jesus Christ",
-        "definition": "In the Act of Contrition, who suffered and died for us?",
+        "definition": "Jesus Christ suffered and died for us.",
         "explanation": "We ask God for mercy in Jesus’ name.",
         "icon": "📖"
       }
@@ -592,11 +634,21 @@
       ],
       "explanation": "Absolution is the granting of forgiveness in God’s name.",
       "learn": {
-        "kind": "concept",
+        "kind": "vocabulary",
         "title": "Absolution",
-        "definition": "Which term means: Words spoken by the priest during the Sacrament of Penance to grant forgiveness of sins in God’s name?",
+        "definition": "Words spoken by the priest during the Sacrament of Penance to grant forgiveness of sins in God’s name",
         "explanation": "Absolution is the granting of forgiveness in God’s name.",
         "icon": "📖"
+      },
+      "practice": {
+        "prompt": "Words spoken by the priest during the Sacrament of Penance to grant forgiveness of sins in God’s name.\nWhat is the word?",
+        "answer": "Absolution",
+        "choices": [
+          "Absolution",
+          "Contrition",
+          "Penance",
+          "Confession"
+        ]
       }
     },
     {
@@ -612,7 +664,7 @@
       "learn": {
         "kind": "concept",
         "title": "The Prodigal Son",
-        "definition": "Which story tells about a father welcoming home his son who had done wrong?",
+        "definition": "The Prodigal Son tells of a father welcoming home his son who had done wrong.",
         "explanation": "The father welcomes his returning son with love, showing forgiveness.",
         "icon": "📖"
       }
@@ -630,7 +682,7 @@
       "learn": {
         "kind": "concept",
         "title": "Zacchaeus",
-        "definition": "Which story tells about a tax collector who promised to repay people he had cheated?",
+        "definition": "Zacchaeus was a tax collector who promised to repay people he had cheated.",
         "explanation": "Zacchaeus changed his ways after meeting Jesus.",
         "icon": "📖"
       }
@@ -648,7 +700,7 @@
       "learn": {
         "kind": "concept",
         "title": "The Lost Sheep",
-        "definition": "Which story tells about a shepherd searching for one missing sheep?",
+        "definition": "The Lost Sheep tells of a shepherd searching for one missing sheep.",
         "explanation": "The shepherd rejoices when the lost sheep is found.",
         "icon": "📖"
       }
@@ -666,7 +718,7 @@
       "learn": {
         "kind": "concept",
         "title": "Welcomed him with love",
-        "definition": "What did the father do when the prodigal son returned?",
+        "definition": "The father welcomed the prodigal son with love.",
         "explanation": "The father shows us God’s mercy.",
         "icon": "📖"
       }
@@ -684,7 +736,7 @@
       "learn": {
         "kind": "concept",
         "title": "He promised to repay people he had cheated",
-        "definition": "How did Zacchaeus show he wanted to change?",
+        "definition": "Zacchaeus showed he wanted to change by promising to repay people he had cheated.",
         "explanation": "He wanted to make up for the wrong he had done.",
         "icon": "📖"
       }
@@ -701,8 +753,8 @@
       "explanation": "The shepherd’s care reminds us of God’s love.",
       "learn": {
         "kind": "concept",
-        "title": "God cares for each of us and rejoices when we return to Him",
-        "definition": "What does the story of the Lost Sheep teach us?",
+        "title": "Faith and life",
+        "definition": "The Lost Sheep teaches us that God cares for each of us and rejoices when we return to Him.",
         "explanation": "The shepherd’s care reminds us of God’s love.",
         "icon": "📖"
       }
