@@ -6,10 +6,10 @@
       "front": "The season when we prepare our hearts for the coming of Jesus at Christmas.",
       "back": "Advent",
       "choices": [
-        "Christmas",
         "Triduum",
+        "Ordinary Time",
         "Advent",
-        "Ordinary Time"
+        "Christmas"
       ],
       "explanation": "The season when we prepare our hearts for the coming of Jesus at Christmas."
     },
@@ -19,8 +19,8 @@
       "choices": [
         "Triduum",
         "Lent",
-        "Advent",
-        "Christmas"
+        "Christmas",
+        "Advent"
       ],
       "explanation": "The season when we celebrate the Birth of Jesus."
     },
@@ -28,10 +28,10 @@
       "front": "The season when we turn away from sin.",
       "back": "Lent",
       "choices": [
-        "Easter",
         "Ordinary Time",
-        "Lent",
-        "Advent"
+        "Easter",
+        "Advent",
+        "Lent"
       ],
       "explanation": "The season when we turn away from sin."
     },
@@ -40,8 +40,8 @@
       "back": "Triduum",
       "choices": [
         "Christmas",
-        "Ordinary Time",
         "Triduum",
+        "Ordinary Time",
         "Lent"
       ],
       "explanation": "The time when we celebrate the suffering, Death, and burial of Jesus."
@@ -50,9 +50,9 @@
       "front": "The season when we celebrate the Resurrection of Jesus.",
       "back": "Easter",
       "choices": [
+        "Lent",
         "Easter",
         "Advent",
-        "Lent",
         "Ordinary Time"
       ],
       "explanation": "The season when we celebrate the Resurrection of Jesus."
@@ -61,10 +61,10 @@
       "front": "The season when we celebrate other events in the life of Christ.",
       "back": "Ordinary Time",
       "choices": [
-        "Easter",
+        "Lent",
         "Ordinary Time",
-        "Advent",
-        "Lent"
+        "Easter",
+        "Advent"
       ],
       "explanation": "The season when we celebrate other events in the life of Christ."
     },
@@ -73,9 +73,9 @@
       "back": "Liturgical year",
       "choices": [
         "Advent",
+        "Liturgical year",
         "Christmas",
-        "Liturgical year seasons",
-        "Liturgical year"
+        "Liturgical year seasons"
       ],
       "explanation": "The Church follows its own calendar to celebrate Jesus all year long."
     },
@@ -83,10 +83,10 @@
       "front": "The seasons that celebrate events of Jesus’ life.",
       "back": "Liturgical year seasons",
       "choices": [
-        "Liturgical year seasons",
-        "Nativity scene",
         "Liturgical year",
-        "Advent wreath"
+        "Advent wreath",
+        "Liturgical year seasons",
+        "Nativity scene"
       ],
       "explanation": "These seasons help us walk through the life of Christ."
     },
@@ -94,10 +94,10 @@
       "front": "A tradition with four candles that helps us prepare to celebrate Jesus’ Birth at Christmas.",
       "back": "Advent wreath",
       "choices": [
-        "Liturgical calendar",
-        "Nativity scene",
+        "Advent wreath",
         "Christmas tree",
-        "Advent wreath"
+        "Liturgical calendar",
+        "Nativity scene"
       ],
       "explanation": "We light the wreath and pray during Advent."
     },
@@ -105,10 +105,10 @@
       "front": "A display that shows what Christ’s Birth may have been like.",
       "back": "Nativity scene",
       "choices": [
-        "Christmas tree",
+        "Nativity scene",
         "Liturgical calendar",
         "Advent wreath",
-        "Nativity scene"
+        "Christmas tree"
       ],
       "explanation": "It helps us imagine the night Jesus was born."
     },
@@ -116,21 +116,21 @@
       "front": "How do we grow by following the Church calendar?",
       "back": "In holiness",
       "choices": [
-        "In holiness",
-        "In wealth",
-        "In height",
-        "In age"
+        "In the number of celebrations",
+        "In knowledge of the calendar only",
+        "In understanding dates only",
+        "In holiness"
       ],
       "explanation": "Celebrating the life of Christ helps us grow closer to God."
     },
     {
-      "front": "Which season appears twice on the liturgical calendar worksheet?",
+      "front": "Which liturgical season occurs twice during the Church year?",
       "back": "Ordinary Time",
       "choices": [
         "Lent",
-        "Ordinary Time",
         "Christmas",
-        "Advent"
+        "Advent",
+        "Ordinary Time"
       ],
       "explanation": "Ordinary Time comes after Christmas and again after Easter."
     },
@@ -138,8 +138,8 @@
       "front": "Which season comes immediately after Advent?",
       "back": "Christmas",
       "choices": [
-        "Lent",
         "Ordinary Time",
+        "Lent",
         "Easter",
         "Christmas"
       ],
@@ -149,10 +149,10 @@
       "front": "What is the liturgical color of Advent?",
       "back": "Purple",
       "choices": [
-        "White",
+        "Green",
         "Rose",
         "Purple",
-        "Green"
+        "White"
       ],
       "explanation": "Purple reminds us of penance."
     },
@@ -160,21 +160,21 @@
       "front": "What does purple remind us of during Advent?",
       "back": "Penance",
       "choices": [
-        "The Resurrection",
-        "Everlasting life",
         "Joy at Jesus’ Birth",
-        "Penance"
+        "Penance",
+        "The Resurrection",
+        "Everlasting life"
       ],
       "explanation": "We do penance by making sacrifices."
     },
     {
-      "front": "How long does Advent last, according to the study guide?",
+      "front": "How long does Advent last?",
       "back": "Four weeks",
       "choices": [
         "Four weeks",
-        "Two weeks",
         "Three weeks",
-        "Six weeks"
+        "Six weeks",
+        "Two weeks"
       ],
       "explanation": "The teacher’s guide says Advent lasts four weeks."
     },
@@ -183,9 +183,9 @@
       "back": "Make sacrifices",
       "choices": [
         "Make sacrifices",
-        "Light Christmas tree lights",
         "Set up a Nativity scene",
-        "Decorate a Christmas tree"
+        "Decorate a Christmas tree",
+        "Light Christmas tree lights"
       ],
       "explanation": "Sacrifices show our love for God and sorrow for sin."
     },
@@ -193,10 +193,10 @@
       "front": "What do Advent sacrifices show about our feelings toward God?",
       "back": "We love God",
       "choices": [
+        "We rejoice at Jesus’ Birth",
+        "We celebrate Jesus’ Resurrection",
         "We love God",
-        "We do not need God",
-        "We have forgotten God",
-        "We are angry with God"
+        "We remember Jesus’ burial"
       ],
       "explanation": "Making sacrifices shows our love for God."
     },
@@ -204,9 +204,9 @@
       "front": "What do Advent sacrifices show about our sins?",
       "back": "We are sorry for them",
       "choices": [
-        "We want to repeat them",
-        "We want to hide them",
-        "We are proud of them",
+        "We are celebrating Easter",
+        "We are remembering Jesus’ Baptism",
+        "We are celebrating Jesus’ Birth",
         "We are sorry for them"
       ],
       "explanation": "Penance shows that we are sorry for our sins."
@@ -215,10 +215,10 @@
       "front": "Why do we make sacrifices during Advent?",
       "back": "To prepare our hearts to welcome Jesus",
       "choices": [
-        "To remember Jesus’ burial",
         "To celebrate other events of Christ’s life",
         "To prepare our hearts to welcome Jesus",
-        "To celebrate the Resurrection"
+        "To celebrate the Resurrection",
+        "To remember Jesus’ burial"
       ],
       "explanation": "Sacrifices help prepare our hearts for Christmas."
     },
@@ -226,9 +226,9 @@
       "front": "How many candles are on an Advent wreath?",
       "back": "Four",
       "choices": [
-        "One",
         "Four",
         "Three",
+        "One",
         "Five"
       ],
       "explanation": "There are three purple candles and one rose candle."
@@ -237,9 +237,9 @@
       "front": "What are the colors of the four Advent candles?",
       "back": "Three purple and one rose",
       "choices": [
+        "Three purple and one rose",
         "Three rose and one purple",
         "Two purple and two rose",
-        "Three purple and one rose",
         "Four white"
       ],
       "explanation": "Purple represents penance; rose represents rejoicing."
@@ -249,8 +249,8 @@
       "back": "Three",
       "choices": [
         "Four",
-        "Two",
         "One",
+        "Two",
         "Three"
       ],
       "explanation": "Three of the four candles are purple."
@@ -260,8 +260,8 @@
       "back": "One",
       "choices": [
         "Two",
-        "Four",
         "One",
+        "Four",
         "Three"
       ],
       "explanation": "One candle is rose or pink."
@@ -270,8 +270,8 @@
       "front": "What do the purple Advent candles represent?",
       "back": "Penance",
       "choices": [
-        "The announcement of Jesus’ Birth",
         "Rejoicing that Jesus’ coming is near",
+        "The announcement of Jesus’ Birth",
         "Penance",
         "Everlasting life in Heaven"
       ],
@@ -282,9 +282,9 @@
       "back": "Rejoicing that Jesus’ coming is near",
       "choices": [
         "Rejoicing that Jesus’ coming is near",
+        "Turning away from sin during Lent",
         "Penance",
-        "Jesus’ burial",
-        "Turning away from sin during Lent"
+        "Jesus’ burial"
       ],
       "explanation": "Rose or pink shows our joy that Jesus’ coming is near."
     },
@@ -293,9 +293,9 @@
       "back": "Each week of Advent",
       "choices": [
         "Only on Christmas Day",
-        "Each week of Advent",
         "Only on Easter Sunday",
-        "Each day of Advent"
+        "Each day of Advent",
+        "Each week of Advent"
       ],
       "explanation": "Each week another candle is lit and the darkness gets brighter."
     },
@@ -303,10 +303,10 @@
       "front": "The lights on the Advent candles remind us that Jesus is the _____.",
       "back": "Light of the World",
       "choices": [
-        "Light of the World",
         "Son of David",
+        "Good Shepherd",
         "Son of Mary",
-        "Good Shepherd"
+        "Light of the World"
       ],
       "explanation": "The textbook identifies the candlelight with Jesus, the Light of the World."
     },
@@ -322,23 +322,12 @@
       "explanation": "We prepare for Christmas and for Jesus’ Second Coming at the end of time."
     },
     {
-      "front": "What is the Advent faith challenge on page 314?",
-      "back": "Pray a short prayer each day",
-      "choices": [
-        "Send a Christmas card",
-        "Place wise men near the manger",
-        "Pray a short prayer each day",
-        "Decorate a Christmas tree"
-      ],
-      "explanation": "Daily prayer helps us prepare our hearts."
-    },
-    {
       "front": "What did God send Jesus to do?",
       "back": "Save us from our sins",
       "choices": [
-        "Build a temple",
-        "Become a tax collector",
         "Save us from our sins",
+        "Become a tax collector",
+        "Build a temple",
         "Lead the wise men"
       ],
       "explanation": "Matthew 1:21 tells us Jesus will save His people from their sins."
@@ -347,9 +336,9 @@
       "front": "Where was Jesus born?",
       "back": "Bethlehem",
       "choices": [
-        "Jericho",
-        "Nazareth",
         "Jerusalem",
+        "Nazareth",
+        "Jericho",
         "Bethlehem"
       ],
       "explanation": "Mary and Joseph traveled to Bethlehem before Jesus was born."
@@ -359,9 +348,9 @@
       "back": "In a manger",
       "choices": [
         "In an inn",
+        "In a temple",
         "In a manger",
-        "In a boat",
-        "In a temple"
+        "In a boat"
       ],
       "explanation": "There was no place for them in the inn."
     },
@@ -369,10 +358,10 @@
       "front": "Why did Mary lay Jesus in a manger?",
       "back": "There was no place for them in the inn",
       "choices": [
+        "They were visiting the wise men",
         "There was no place for them in the inn",
-        "Joseph was a shepherd",
-        "The wise men asked her to",
-        "They were celebrating Easter"
+        "They had not yet reached Bethlehem",
+        "They were staying at the temple"
       ],
       "explanation": "Luke 2:7 explains that there was no place in the inn."
     },
@@ -380,10 +369,10 @@
       "front": "When does the Christmas season begin?",
       "back": "With Masses on Christmas Eve",
       "choices": [
-        "On the first Sunday of Advent",
+        "On January 6",
         "With Masses on Christmas Eve",
         "On Easter Sunday",
-        "On January 6"
+        "On the first Sunday of Advent"
       ],
       "explanation": "The Church begins celebrating Christmas with the Christmas Eve Masses."
     },
@@ -391,10 +380,10 @@
       "front": "What event marks the end of the Christmas season?",
       "back": "The Baptism of Jesus",
       "choices": [
-        "The Second Coming",
+        "The Baptism of Jesus",
         "The Birth of Jesus",
-        "The Resurrection of Jesus",
-        "The Baptism of Jesus"
+        "The Second Coming",
+        "The Resurrection of Jesus"
       ],
       "explanation": "The chapter summary says Christmas continues until the Baptism of Jesus."
     },
@@ -402,10 +391,10 @@
       "front": "What is the liturgical color of Christmas?",
       "back": "White",
       "choices": [
-        "Rose",
         "Purple",
         "White",
-        "Green"
+        "Green",
+        "Rose"
       ],
       "explanation": "White reminds us of the joy of Jesus’ Birth."
     },
@@ -413,10 +402,10 @@
       "front": "What does the color white represent at Christmas?",
       "back": "Joy",
       "choices": [
-        "Sorrow for sin",
         "Penance",
-        "Joy",
-        "Waiting for Jesus’ coming"
+        "Waiting for Jesus’ coming",
+        "Sorrow for sin",
+        "Joy"
       ],
       "explanation": "We rejoice because God sent our Savior."
     },
@@ -426,8 +415,8 @@
       "choices": [
         "We begin the season of Lent",
         "Advent has four candles",
-        "We celebrate Jesus’ burial",
-        "God sent our Savior"
+        "God sent our Savior",
+        "We celebrate Jesus’ burial"
       ],
       "explanation": "Christmas celebrates the Birth of Jesus, our Savior."
     },
@@ -435,10 +424,10 @@
       "front": "Who makes up the Holy Family?",
       "back": "Jesus, Mary, and Joseph",
       "choices": [
-        "Joseph, Abraham, and Moses",
         "Jesus, Mary, and Joseph",
-        "Mary, Elizabeth, and John",
-        "Jesus, Peter, and John"
+        "Jesus, Peter, and John",
+        "Joseph, Abraham, and Moses",
+        "Mary, Elizabeth, and John"
       ],
       "explanation": "The Holy Family is baby Jesus, Mary, and Joseph."
     },
@@ -446,10 +435,10 @@
       "front": "Who else is usually included in a Nativity scene besides the Holy Family?",
       "back": "Shepherds and wise men",
       "choices": [
-        "Tax collectors and fishermen",
-        "Shepherds and wise men",
+        "Kings and Roman soldiers",
         "Priests and apostles",
-        "Kings and Roman soldiers"
+        "Tax collectors and fishermen",
+        "Shepherds and wise men"
       ],
       "explanation": "The textbook says Nativity scenes usually include shepherds and wise men."
     },
@@ -458,31 +447,31 @@
       "back": "Churches and homes",
       "choices": [
         "Only in homes",
-        "Churches and homes",
         "Only in schools",
-        "Only in churches"
+        "Only in churches",
+        "Churches and homes"
       ],
       "explanation": "The teacher’s guide names churches and homes."
     },
     {
-      "front": "What can we do in front of a Nativity scene?",
+      "front": "How can we honor Jesus when we see a Nativity scene?",
       "back": "Pray to baby Jesus and the Holy Family",
       "choices": [
-        "Remember Jesus’ burial",
-        "Light another Advent candle",
+        "Pray to baby Jesus and the Holy Family",
         "Celebrate Jesus’ Resurrection",
-        "Pray to baby Jesus and the Holy Family"
+        "Remember Jesus’ burial",
+        "Light another Advent candle"
       ],
-      "explanation": "The teacher’s guide also specifically mentions praying to Jesus and Mary."
+      "explanation": "The Nativity scene helps us remember Jesus’ Birth and pray to baby Jesus and the Holy Family."
     },
     {
       "front": "What does a Nativity scene help us imagine?",
       "back": "The night Jesus was born",
       "choices": [
         "The day Jesus was baptized",
+        "The day Jesus entered Jericho",
         "The day Jesus rose from the dead",
-        "The night Jesus was born",
-        "The day Jesus entered Jericho"
+        "The night Jesus was born"
       ],
       "explanation": "A Nativity scene shows what Christ’s Birth may have been like."
     },
@@ -490,10 +479,10 @@
       "front": "Which part of a Christmas tree represents new life and everlasting life in Heaven?",
       "back": "Evergreen leaves",
       "choices": [
-        "Gifts beneath the tree",
         "Evergreen leaves",
+        "Angel or star",
         "Lights",
-        "Angel or star"
+        "Gifts beneath the tree"
       ],
       "explanation": "Evergreen leaves remind us that Jesus gives us new and everlasting life."
     },
@@ -502,9 +491,9 @@
       "back": "Lights",
       "choices": [
         "Evergreen leaves",
-        "Angel or star",
         "Tree trunk",
-        "Lights"
+        "Lights",
+        "Angel or star"
       ],
       "explanation": "Christmas tree lights remind us of Jesus’ light."
     },
@@ -512,9 +501,9 @@
       "front": "Which decoration reminds us that God announced Christ’s Birth to the whole world?",
       "back": "Angel or star",
       "choices": [
-        "Tree trunk",
-        "Lights",
         "Evergreen leaves",
+        "Lights",
+        "Tree trunk",
         "Angel or star"
       ],
       "explanation": "The angel or star is placed on top of the tree."
@@ -523,23 +512,12 @@
       "front": "What does the Christmas tree as a whole remind us of?",
       "back": "Jesus’ Birth is God’s gift to the world",
       "choices": [
+        "Jesus’ Birth is God’s gift to the world",
         "Jesus’ burial",
         "The beginning of Lent",
-        "The four weeks of Advent",
-        "Jesus’ Birth is God’s gift to the world"
+        "The four weeks of Advent"
       ],
       "explanation": "The tree reminds us of God’s gift of Jesus."
-    },
-    {
-      "front": "What is the Christmas faith challenge on page 320?",
-      "back": "Send a Christmas card to someone you have not seen in a while",
-      "choices": [
-        "Send a Christmas card to someone you have not seen in a while",
-        "Light another Advent candle each week",
-        "Color the liturgical calendar purple",
-        "Pray a short prayer each day of Advent"
-      ],
-      "explanation": "Sending a card is a way to show God’s love."
     }
   ]
 }
